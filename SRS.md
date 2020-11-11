@@ -23,7 +23,7 @@ Dr. Jacques Carette
 - [1. Introduction](#1-introduction)
   * [1.1. Document Purpose](#11-document-purpose)
   * [1.2 Product Scope](#12-product-scope)
-  * [1.3 Definitions, Acronyms and Abbreviations](#13-definitions--acronyms-and-abbreviations)
+  * [1.3 Definitions, Acronyms and Abbreviations](#13-definitions,-acronyms-and-abbreviations)
   * [1.4 References](#14-references)
 - [2. Product Overview](#2-product-overview)
   * [2.1 Product Perspective](#21-product-perspective)
