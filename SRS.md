@@ -63,7 +63,7 @@ The Target User:
 
 The project will result in a Python Learning application version 1.0. It will be a product that tackles the task of educating people and in particular first-year university students in their first programming course. For a majority of students, programming is a new endeavour for them in terms of the knowledge but more importantly also the application of the knowledge. One of the key aspects that students are unable to experience is the act of actually coding numerous programs on their own to test their understanding of a concept. This application is made for the purpose of tackling that issue and giving students, in particular, that opportunity to get the repetition of applying theoretical knowledge they learn in course to solving a problem. 
 
-## 1.3 Definitions Acronyms and Abbreviations
+## 1.3 Definitions, Acronyms and Abbreviations
 
 **AODA**: Accessibility for Ontarians with Disabilities Act
 
