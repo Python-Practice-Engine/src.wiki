@@ -111,5 +111,75 @@ The project has numerous assumptions and dependencies. Some of the assumptions w
 
 ## 2.6 Apportioning of Requirements
 
-This is not applicable to this project. 
+This is not applicable to this project.
+
+3. Requirements
+
+3.1 External Interfaces
+
+3.1.1 User interfaces
+
+Introduction:
+
+This section will cover all aspects of user interface design, technologies, requirements, and design decisions. The user interface will be divided up into the site’s different webpages, then those webpages will be broken down into reusable React.js (React) components. Since none of us are UI designers we will be using components from well-designed React libraries like ReactStrap (Bootstrap) and Material-UI. Using pre-made React libraries will allow for a professional-looking site without re-inventing the “design wheel”. While actual implementation and in-depth designs are not included in this document there are wireframe diagrams to provide a rough idea of what the site will look like.
+
+Interface Between User and Product:
+
+The Python Practice Engine will be an online platform. Since it is a web application users will interface with it through a browser. As a result, the site needs to be compatible with the following browsers: Google Chrome, Safari, Firefox, and Microsoft Edge. While Internet Explorer is not yet at end-of-life it will be in a few months and therefore it is not worth making the site compatible with it. Since the site will have an in-browser IDE users will predominantly be accessing the site through a Desktop computer rather than a mobile phone. It is not reasonable at this time to write code over a phone, so the IDE portion of the site does not need to be able to fit a phone screen, but the rest of the site should be responsive. A user should be able to read the content of the site through a smaller-screened mobile device and the IDE will just be hidden once the screen becomes smaller than a predetermined size. As well, this site is intended to be used by students who are learning Python for the first time, so users should be comfortable using web browsers and computers in general. While there is an assumed level of technical skills the site should still be easy and intuitive to use.
+
+Usability requirements:
+
+Outlined below are some usability requirements alongside their informal definition. Beneath each category of requirements are features that will be found in our capstone project.
+
+* **Learnability**: How quickly the user can pick up how to use the site
+  * There will be relatively few features, so users will only need to learn how to use the in-browser IDE
+  * The IDE will follow a similar design to popular IDE’s like Eclipse and Visual Studio. There will be a play button at the top, the code will run, and then there will be a success message if all cases have passed or an error message if cases fail or there are compilation errors.
+  * After completing one question it will become clear how to navigate the site because all questions will follow the same workflow. The workflow will roughly be: write code -> compile code -> see if test cases pass -> move onto next question or re-try the current one. 
+* **Accessibility**: How accessible is the site for users with disabilities.
+  * Using alternate text for any images displayed
+  * Assure the UI is responsive, so users which larger to smaller screen settings can still use and read the site
+  * Making colours high-contrast, so users with visual impairments can see easily read the text displayed
+  * Making the IDE window resizable
+  * Enabling ARIA labels, so users with screen readers can navigate the site
+  * Error Tolerance: Assuring that there are minimal errors within the site and the site fails gracefully
+  * Assuring that any potential failures are accounted for and the error message is detailed so that users can understand that it is the site that failed, not them. 
+* **Subjective satisfaction**: How nice is the site to use?
+  * Using pre-made React libraries will make the site look and feel professional. Material-UI and ReactStrap were made by professional designers and teams, so they meet modern web design standards. It will make the site feel legitimate and modern.
+  * There will be fun and encouraging messages whenever a user moves on to the next question, so the site is fun to use and feels like a game.
+* **Functionality**: What the application can do
+  * Compile Python code and run test cases
+  * Have a list of Python questions users can do
+  * Have a concept graph to represent which questions need to be completed before the user can move onto the next concept
+
+**Convenience requirements**: 
+
+* User accounts
+* Showing a user’s progress, (i.e. where they are in the concept graph)
+* Having an admin view where Dr. Browne can upload new questions through a UI rather than having to manually add new questions to the database
+
+**React**:
+
+To build the front-end or the user interface we will be using React.JS. React has become the standard web framework for creating reusable web components. The amazing thing about React is that developers are able to create their own React libraries reuse components rather than copying and pasting HTML to recreate the same component. While we will be using external libraries there will be a lot of customization, so in the end, we will create our own library of React components that are a mix of external components and customized components. 
+
+**React Libraries**:
+
+We will be using a mix of two React libraries. We will be using Twitter’s React library, ReactStrap and Google’s React library Material-UI. Using a mix of these two libraries will allow us to customize the design while still keeping it consistent. Also using ReactStrap’s container and grid layout will assure that the design is responsive. 
+
+_Software components_:
+
+<ins>Web Pages</ins>:
+
+Below we have outlined the different pages that our site will contain. Each page has a description, a diagram of what it might look like, and its purpose. 
+ 
+<ins>Landing Page</ins>:
+
+**Description**: 
+
+The landing page will be the first page a user sees when they navigate to the site. It will have a simple welcome message, a description of the site, and a place where users can login or register. 
+ 
+**Purpose**:
+
+The landing page will be the very first page users see when they visit the site, so it’s important that it contains a blurb about what the site is and why users should sign up for it. It should also draw users to the signup button so that they start using the site.
+
+**Diagram**:
 
