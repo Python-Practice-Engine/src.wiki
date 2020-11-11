@@ -1,0 +1,26 @@
+# Capstone-Software Requirements Document
+### Course: COMPSCI 4ZP6A: Capstone Project
+### Members:
+Noa Barsky-400142243
+
+Connor Hewick-400129482
+
+Akram Elwazani-400137397
+
+Razi Syed-001431093
+
+Afzal Chishti-40088475
+
+### Instructor: 
+Dr. Jacques Carette
+
+### Date: 
+2020-10-19
+
+***
+# Table of Contents
+
+***
+
+# 1. Introduction
+## 1.1. Document Purpose
