@@ -19,12 +19,7 @@ Dr. Jacques Carette
 
 ***
 # Table of Contents
-- [Capstone-Software Requirements Document](#capstone-software-requirements-document)
-    + [Course: COMPSCI 4ZP6A: Capstone Project](#course--compsci-4zp6a--capstone-project)
-    + [Members:](#members-)
-    + [Instructor:](#instructor-)
-    + [Date:](#date-)
-- [Table of Contents](#table-of-contents)
+
 - [1. Introduction](#1-introduction)
   * [1.1. Document Purpose](#11-document-purpose)
 
