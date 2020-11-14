@@ -6,14 +6,14 @@
 ## Concepts
 
 ## Modules
-### Secrets
+### Module Secrets
 | Modules     |    Secrets    |  Traceability |
 |-------------|:-------------:|------:|
 | IDE         |   |    |
 | Skulpt      |   |    |
 | Code Mirror |   |    |
 
-### Interface
+### Modules Interface Specification (MIS)
 
 ## SRS Changes
 
