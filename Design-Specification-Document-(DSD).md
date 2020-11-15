@@ -15,6 +15,63 @@
 
 ### Modules Interface Specification (MIS)
 
+### Skulpt Module
+
+#### Template Module 
+Skulpt
+
+#### Uses
+None
+
+#### Syntax
+#### Exported Constants
+None
+
+#### Exported Types
+None
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| Skulpt |  | Skulpt |  |
+#### Semantics
+#### State Variables
+codeInput: *string*
+
+codeOutput: *string*
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+new Skulpt():
+ - output: out := self
+ - transitions: codeInput, codeOutput
+
+componentDidMount():
+ - output: out := Inserts third-party plugin *Skulpt* for the creation of a Python interpreter.
+
+componentDidMount():
+ - output: out := Unloads third-party plugin *Skulpt*, used for cleanup of the method.
+
+render():
+ - output: out := Front-end html constituting the code editor protion of the IDE Interface Module.
+
+interpreter():
+ - output: out := Compiles Python code into Javascript which is then executed using the internal run-time environment provided by the third-party plugin.
+
+getElementById(*string*: id):
+ - output: out := First *Object* with the specified ID.
+
+outf(*string*: text):
+ - output: out := Appends *text* to the pre element constituting the *output*of the Python code execution.
+ 
+builtinRead(x):
+ - output: out := Configuration of code editor input for Python.
+
 ## SRS Changes
 
 ## Dependencies 
