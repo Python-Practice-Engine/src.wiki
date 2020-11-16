@@ -74,6 +74,51 @@ outf(*string*: text):
 builtinRead(x):
  - output: out := Configuration of code editor input for Python.
 
+### MyCodeMirror Module
+#### Template Module 
+MyCodeMirror
+
+#### Uses
+None
+
+#### Syntax
+#### Exported Constants
+None
+
+#### Exported Types
+None
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| MyCodeMirror |  | MyCodeMirror |  |
+#### Semantics
+#### State Variables
+document: *DOM Object*
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+new MyCodeMirror():
+ - output: out := self
+ - transitions: document := Replaces the a predesigniated *HTMLElement* with a code editor instance of CodeMirror. 
+
+componentDidMount():
+ - tranisition: document := Inserts third-party plugin *CodeMirror* for the creation of a Python interpreter.
+
+componentDidMount():
+ - transition: document := Unloads third-party plugin *CodeMirror*, used for cleanup of the method.
+
+getElementById(*string*: id):
+ - output: out := First *Object* with the specified ID.
+
+CodeMirror(*HTMLElement*: textArea, *optional config:* configObj):
+ - output: out := CodeMirror code editior instance.
+
 ## SRS Changes
 
 ## Dependencies 
