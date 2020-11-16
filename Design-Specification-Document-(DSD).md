@@ -36,6 +36,8 @@ None
 | Skulpt |  | Skulpt |  |
 #### Semantics
 #### State Variables
+document: *DOM Object*
+
 codeInput: *string*
 
 codeOutput: *string*
@@ -49,25 +51,25 @@ None
 #### Access Routine Semantics
 new Skulpt():
  - output: out := self
- - transitions: codeInput, codeOutput
+ - transitions: codeInput, codeOutput, document
 
 componentDidMount():
- - output: out := Inserts third-party plugin *Skulpt* for the creation of a Python interpreter.
+ - transition: document := Inserts third-party plugin *Skulpt* for the creation of a Python interpreter.
 
 componentDidMount():
- - output: out := Unloads third-party plugin *Skulpt*, used for cleanup of the method.
+ - transition: document := Unloads third-party plugin *Skulpt*, used for cleanup of the method.
 
 render():
  - output: out := Front-end html constituting the code editor protion of the IDE Interface Module.
 
 interpreter():
- - output: out := Compiles Python code into Javascript which is then executed using the internal run-time environment provided by the third-party plugin.
+ - transition: codeOutput := Compiles Python code into Javascript which is then executed using the internal run-time environment provided by the third-party plugin.
 
 getElementById(*string*: id):
  - output: out := First *Object* with the specified ID.
 
 outf(*string*: text):
- - output: out := Appends *text* to the pre element constituting the *output*of the Python code execution.
+ - transition: codeOutput := Appends *text* to the pre element constituting the *output* of the Python code execution.
  
 builtinRead(x):
  - output: out := Configuration of code editor input for Python.
