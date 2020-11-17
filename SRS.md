@@ -34,6 +34,12 @@ Dr. Jacques Carette
   * [2.6 Apportioning of Requirements](#26-apportioning-of-requirements)
 - [3. Requirements](#3-requirements)
   * [3.1 External Interfaces](#31-external-interfaces)
+  * [3.2 Functional Requirements](#32-functional-requirements)
+  * [3.3 Quality of Service](#33-quality-of-service)
+  * [3.4 Compliance](#34-compliance)
+  * [3.5 Design and Implementation)(#35-design-and-implementation)
+- [4. Verification](#4-verification)
+- [5. Risks](#5-risks)
 ***
 
 # 1. Introduction
@@ -291,3 +297,515 @@ Below are some of the tools that will be used throughout the project.
 - MySQL
 - Skulpt
 - Github
+
+## 3.2 - Functional Requirements
+
+| ID:FR-1 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-2 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-3 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-4 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-5 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-6 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-7 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-8 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-9 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-10 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-11 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-12 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-13 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-14 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-15 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-16 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-17 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-18 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-19 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-20 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-21 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-22 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-23 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+| ID:FR-24 | Type: |
+| -----------| --------- |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | **Supporting Material:** N/A|
+
+## 3.3 - Quality of Service
+### 3.3.1 - Performance Requirements
+
+**Speed and Latency**
+| ID:PR-1 | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:PR-2 | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:PR-3 | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:PR-4 | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:PR-5 | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+**Precision or Accuracy**
+| ID:PR-6 | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:PR-7 | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:PR-8 | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+**Robustness or Fault Tolerance**
+| ID:PR-9 | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:PR-10 | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:PR-11 | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+**Capacity:**
+| ID:PR-12| Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:PR-13 | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+**Scalability and Extensibility:**
+| ID:PR-14 | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:PR-15 | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+**Longevity:**
+| ID:PR-16 | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+### 3.3.2 - Security Requirements
+| ID:SR- | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:SR- | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:SR- | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+### 3.3.3 - Reliability and Availability Requirements
+| ID:RAR- | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:RAR- | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+### 3.3.4 - Operational and Environmental Requirements
+
+**Release Requirements**
+| ID:OER- | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+**Expected Physical Environment**
+_There is no expected physical environment for this project._
+
+**Adaptability Requirements**
+| ID:OER- | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Connor Hewick |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+**Cultural Requirements:**
+| ID:CR- | Type: |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Afzal Chishti |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+## 3.4 - Compliance
+
+| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Afzal Chishti |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Afzal Chishti |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Afzal Chishti |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Afzal Chishti |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Afzal Chishti |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Afzal Chishti |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Afzal Chishti |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Afzal Chishti |
+| **Description:** | konnichiwa |
+| **Rationale:** | juuban |
+| **Fit Criterion:** | hinataShoyou |
+| **Priority:** | |
+
+## 3.5 - Design and Implementation
+### 3.5.1 - Installation
+No installation in particular is required for using the application since the end goal would be to have a publicly accessible website. The website will be best supported on certain browsers and such as Chrome, Safari, Firefox and Edge. In addition, the site will be best supported on particular versions of the browser. Some particular constraints would be to ensure that users have a decent Wi-Fi connection though the site won’t require an extreme amount as there will be little to no streaming. 
+
+### 3.5.2 - Distribution
+The distribution will not be an issue for this particular project as the site will be hosted on servers.
+
+### 3.5.3 - Maintainability
+The first maintenance requirements would be to ensure that code is organized with separation of backend and frontend. Some attributes that would be paramount in retaining high maintainability would be to ensure modularity, readability and standardization across the board. 
+
+### 3.5.4 - Reusability
+One of the best advantages of using React will be the fact that components can be reused quite easily throughout the site. In addition, with web development, there are tons of online resources and examples that can be drawn on as a source of inspiration or as a base foundation for the project. 
+
+### 3.5.5 - Portability
+Portability will not be an issue in this case since the website will be hosted on a publicly accessible URL. 
+
+### 3.5.6 - Cost
+The main cost would entail the price of hosting the site. This will be taken care of by the supervisor and excluding that, there will not be any additional costs.
+
+### 3.5.7 - Deadlines
+
+| Tasks | Date | Components |
+| ----- | ---- | ---------- |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+|  |  |  |
+_dates are an estimate and are expected to change throughout the course of the year_
+
+# 4 - Verification
+The operational requirements of the system fall into one of two categories, they are either 1) internal or 2) external. That is to say, the results of the requirements are either largely viewable by the user or invisible to the user. Internal functional requirements can only be verified to have successfully met their “Fit Criterion” by mock testing, whereas external requirements will be largely tested the standard way using unit testing. Other variations of testing will focus less on functionality and more on quality, such as performance. More details on how the unit and mock testing, as well as other forms of testing, will be performed are listed below: 
+- **Unit testing:** We will use Unit testing frameworks like JUnit to test portions of our code. Unit testing will also be used to assure that no new code breaks previous functionality
+- **Mock testing:** Using libraries like Jest we can mock the behaviour of API’s to validate they return the data we expect when called
+- **Event testing:** Use system logging to test that React component events and transitions are handled properly.
+- **Performance testing:** Use in-app logging or performance metric library to realize non-functional requirements of speed and latency.
+- Will ensure that product is developed in a test-driven approach ensuring that static verification is done from the beginning
+  * Static verification is useful for proving the correctness of the program
+  * Testing is done without testing on application-level but by an assessment of code and documentation
+- As the deadline approaches will have code freeze for a couple of days to do dynamic testing
+  * Dynamic testing is useful for finding faults and bugs
+  * Checks functional behaviour of the system, also commonly referred to as validation testing
+
+# 5 - Risks
+One major risk would be creating an inappropriate algorithm for dynamically suggesting problems to the user. The algorithm for dynamically suggesting problems will be a new concept for the team and will require us to look into new technology that we are unfamiliar with. In addition, the algorithm for ranking the difficulty of the problem is of utmost importance to be fairly accurate otherwise there is the risk of giving users’ problems that are significantly tougher than the level they are comfortable with.
