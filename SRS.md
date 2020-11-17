@@ -32,7 +32,8 @@ Dr. Jacques Carette
   * [2.4 User Characteristics](#24-user-characteristics)
   * [2.5 Assumptions and Dependencies](#25-assumptions-and-dependencies)
   * [2.6 Apportioning of Requirements](#26-apportioning-of-requirements)
-
+- [3. Requirements](#3-requirements)
+  * [3.1 External Interfaces](#31-external-interfaces)
 ***
 
 # 1. Introduction
@@ -113,11 +114,11 @@ The project has numerous assumptions and dependencies. Some of the assumptions w
 
 This is not applicable to this project.
 
-3. Requirements
+# 3. Requirements
 
-3.1 External Interfaces
+## 3.1 External Interfaces
 
-3.1.1 User interfaces
+### 3.1.1 User interfaces
 
 Introduction:
 
