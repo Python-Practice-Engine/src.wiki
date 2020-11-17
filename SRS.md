@@ -184,3 +184,110 @@ The landing page will be the very first page users see when they visit the site,
 
 **Diagram**:
 
+<ins>Login Page</ins>:
+
+**Description**: 
+ 
+ 
+**Purpose**:
+
+**Diagram**:
+
+<ins>Registration Page</ins>:
+
+**Description**: 
+
+ 
+**Purpose**:
+
+**Diagram**:
+
+<ins>Account Landing Page</ins>:
+
+**Description**: 
+
+ 
+**Purpose**:
+
+**Diagram**:
+
+<ins>Questions homepage</ins>:
+
+**Description**: 
+
+
+**Purpose**:
+
+**Diagram**:
+
+<ins>In-Browser/IDE</ins>:
+
+**Description**: 
+
+**Purpose**:
+
+**Diagram**:
+
+
+**React Components**:
+
+Outlined below are some of the React components that will be used across the site for different pages. It’s important to mention this because these React components will come together to create the React pages.
+
+_Question_:
+
+**Description**:
+The question component will be used whenever a question is clicked, it still displayed the question title and description. 
+
+**Image:
+
+_Navbar_:
+
+**Description**:
+The navbar component will be used across the site. It makes sense to make it a component since it will make it more reusable. We will be using the pre-made navbar from React.JS. 
+
+**Image:
+
+
+Source: https://reactstrap.github.io/components/navbar/
+
+_In-Browser IDE_:
+
+**Description**:
+We will be using Skulpt which is an in-browser Python interpreter. Creating a new Python interpreter for the browser from scratch is a project within itself, so it makes the most sense to utilize tools that have already been made. 
+
+**Image:
+
+Source: https://skulpt.org/
+
+_Lists_:
+
+**Description**:
+There will be lots of list-like components throughout the site, so it is important to pick a list component to be used throughout. Using the same React components throughout is very important to maintaining a persistent design.
+
+**Image:
+
+
+### 3.1.2 - Hardware Interfaces
+Since this is a web-based application it is portable and not hardware dependent. 
+
+### 3.1.3 - Software Interfaces
+**Databases:**
+
+We will be using a relational database to store data about: user accounts (passwords, usernames, and emails), questions, tutorials, and any other writing on the site. The database we will be using in MySQL 8.0.21. MySQL is open-source and many members of the group have experience with it. As well, it is very popular, so there are lots of online resources and integrates well with Node.JS and Amazon Web Services. 
+
+**Python:**
+The in-browser IDE will only support Python since users will be students learning Python. Only versions of Python3 will be supported because Python2 has officially reached end-of-life. 
+**API's:**
+_In order to keep our application more organized, each API will do one thing and fetch one set of data. These four API’s are a preliminary outline of the potential API’s needed._
+- User data API: An API that fetches data from the Users table, including verifying a user has an account and adding new users when they register. 
+- Content API: An API that fetches all the content for the landing page and any other blurbs. 
+- Tutorial API: An API that fetches all the data for the tutorials on the site. 
+- Question API: An API that fetches all the data for the questions, including the question description, the question’s test cases, and any other information pertaining to the question. 
+
+**Tools:**
+Below are some of the tools that will be used throughout the project.
+- React.JS
+- Node.JS
+- MySQL
+- Skulpt
+- Github
