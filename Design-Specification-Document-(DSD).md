@@ -38,6 +38,8 @@ While in the prior section, there were numerous changes that are likely to occur
 | Skulpt      | Compiles Python code into Javascript while also providing a suitable runtime environment for the code execution. | [TODO](https://github.com/Python-Practice-Engine/src/wiki/SRS) |
 | Code Mirror | Provides UI standard elements for the code editor portion of the IDE, elements such as a number line, Python syntax highlighting, etc. |    [TODO](https://github.com/Python-Practice-Engine/src/wiki/SRS) |
 | Question Orchestrator | Provides an interface to get information from question database. |  |
+| User State | Tracks the state of the user between services. Contains current question data, understood concepts, and completed questions. |  |
+
 
 ### Modules Interface Specification (MIS)
 
@@ -209,6 +211,70 @@ getHarderQuestion(id, concept, UserState):
 getQuestions(concept):
  - output: out := List of question IDs that pertain to a specific concept.
 
+### User State Module
+
+#### Template Module 
+User State
+
+#### Uses
+Concept Graph
+Question
+
+#### Syntax
+#### Exported Constants
+None
+
+#### Exported Types
+UserState
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| UserState |  | UserState |  |
+| setQuestionsState | *Question* | void |  |
+| learned | *string* | void |  |
+| completedQuestion | *int* | void |  |
+| setAnswer | *string* | void |  |
+
+#### Semantics
+#### State Variables
+questionID: *int*
+
+questionDesc: *string*
+
+questionConcept: *string*
+
+questionDiff: *string*
+
+answer: *string*
+
+learningGraph: *Concept Graph*
+
+completedQuestions: *[int]*
+
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+new UserState():
+ - output: out := self
+ - transitions: questionID, questionConcept, questionDiff, answer, learningGraph, completedQuestions
+
+setQuestionsState(question):
+ - transitions: questionID = question.id; questionDesc = question.desc; questionConcept = question.concept; questionDiff = question.difficulty;
+
+learned(concept):
+ - transition: learningGraph := learningGraph.add(concept)
+
+completedQuestion(id):
+ - transition: completedQuestions := completedQuestions.append(id)
+
+setAnswer(ans):
+ - transition: answer := ans
 ## SRS Changes
 
 ## Dependencies 
