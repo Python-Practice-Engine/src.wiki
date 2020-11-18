@@ -35,7 +35,7 @@ While in the prior section, there were numerous changes that are likely to occur
 | Modules     |    Secrets    |  Traceability |
 |-------------|:-------------:|------:|
 | IDE         | Provides a bridge connection between the Python code relevant modules and the front-end/UI modules.  | [TODO](https://github.com/Python-Practice-Engine/src/wiki/SRS) |
-| Skulpt      | Compiles Python code into Javascript while also providing a suitable runtime environment for the code execution. | [TODO](https://github.com/Python-Practice-Engine/src/wiki/SRS) |
+| Skulpt      | Compiles Python code into Javascript while also providing a suitable runtime environment for the code execution. | [TODO](https://github.com/Python-Practice-Engine/src/wiki/SRS#25-assumptions-and-dependencies) |
 | MyCodeMirror | Provides UI standard elements for the code editor portion of the IDE, elements such as a number line, Python syntax highlighting, etc. |    [TODO](https://github.com/Python-Practice-Engine/src/wiki/SRS) |
 | Question Orchestrator | Provides an interface to get information from question database. |  |
 | User State | Tracks the state of the user between services. Contains current question data, understood concepts, and completed questions. |  |
