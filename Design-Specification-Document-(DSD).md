@@ -538,5 +538,5 @@ evaluateProficiency():
 - Introduction of UserState to track progress of the user between stateless services.
 
 ## Dependencies 
-[[images/DepenencyDiagram.png]]
+
 ## Significant Design 
