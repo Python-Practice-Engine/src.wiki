@@ -136,7 +136,7 @@ The Python Practice Engine will be an online platform. Since it is a web applica
 
 Usability requirements:
 
-Outlined below are some usability requirements alongside their informal definition. Beneath each category of requirements are features that will be found in our capstone project.
+_Outlined below are some usability requirements alongside their informal definition. Beneath each category of requirements are features that will be found in our capstone project._
 
 * **Learnability**: How quickly the user can pick up how to use the site
   * There will be relatively few features, so users will only need to learn how to use the in-browser IDE
@@ -176,7 +176,7 @@ _Software components_:
 
 <ins>Web Pages</ins>:
 
-Below we have outlined the different pages that our site will contain. Each page has a description, a diagram of what it might look like, and its purpose. 
+_Below we have outlined the different pages that our site will contain. Each page has a description, a diagram of what it might look like, and its purpose._
  
 <ins>Landing Page</ins>:
 
@@ -192,52 +192,47 @@ The landing page will be the very first page users see when they visit the site,
 
 <ins>Login Page</ins>:
 
-**Description**: 
+**Description/Purpose:**
+The login page is what a user will see when they click the login button. It will allow users with accounts to sign in.
  
- 
-**Purpose**:
 
 **Diagram**:
 
 <ins>Registration Page</ins>:
 
-**Description**: 
-
- 
-**Purpose**:
+**Description/Purpose:**
+This is the page users are directed to when you click sign-up and it will allow users to create an account. There is also a signup button on the login page, so users can make an account if they don’t have one yet. Furthermore, there is a forgot password button that can be used in the scenario to reset the password for a particular existing user.
 
 **Diagram**:
 
 <ins>Account Landing Page</ins>:
 
 **Description**: 
-
+This is the page users will see when they log into their account. It will be personal to each account based on the progress they have made through the questions. 
  
 **Purpose**:
+This is a landing page that provides users with quick shortcuts to questions they need to do next, tutorials, and other resources.
 
 **Diagram**:
 
 <ins>Questions homepage</ins>:
 
-**Description**: 
-
-
-**Purpose**:
+**Description/Purpose:**
+This will be a page that has a link to all the questions available on the site. The questions will be categorized by the topic they cover and go in order from easiest to hardest.
 
 **Diagram**:
 
 <ins>In-Browser/IDE</ins>:
 
-**Description**: 
-
-**Purpose**:
+**Description/Purpose:**
+This is the in-browser Python IDE. It compiles Python code that is written in the text-editor portion. We will be using the plugin-in Skulpt to implement this in-browser IDE. This page will also run the test cases to see if the question passes. On the left of the text editor, there will be a box that shows the question and to the right, there will be a tutorial on the topic to help users. 
 
 **Diagram**:
 
 
 **React Components**:
 
-Outlined below are some of the React components that will be used across the site for different pages. It’s important to mention this because these React components will come together to create the React pages.
+_Outlined below are some of the React components that will be used across the site for different pages. It’s important to mention this because these React components will come together to create the React pages._
 
 _Question_:
 
@@ -300,378 +295,402 @@ Below are some of the tools that will be used throughout the project.
 
 ## 3.2 Functional Requirements
 
-| ID:FR-1 | Type: |
+| ID:FR-1 | Type: Functional |
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to match an interaction in the “Questions” menu with the correct response. |
+| **Rationale:** | Without the ability to do so the user would not be able to properly interact with the difficulty-adjustment functionality of the system. |
+| **Fit Criterion:** | When the user interacts with the “Questions” menu, the system takes the input and determines the appropriate action to be done and response to be shown back to the user.  |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-2 | Type: |
+| ID:FR-2 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to match an interaction in the “Code”/”IDE” screen with the correct response. |
+| **Rationale:** | Without the ability to do so the user would not be able to write their answer to the system provided question. |
+| **Fit Criterion:** | The “Code” screen should not only allow the user to type out the program solution, but also give them the ability to execute that code and display the results in the “result” screen. |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-3 | Type: |
+| ID:FR-3 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to match an interaction in the “Help” screen with the correct response. |
+| **Rationale:** | Without the ability to do so the user would not be able to select the concept with which they require further explanation or assistance. |
+| **Fit Criterion:** | The system should take the user’s input and determine which of the displayed concepts, related to the programming problem, they require further help with. |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-4 | Type: |
+| ID:FR-4 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must provide a Python programming question/problem to the user. |
+| **Rationale:** | Without the ability to do so the system would not be able to function, as its primary purpose is to teach the user the Python programming language through continuous practice. |
+| **Fit Criterion:** | The system should be able to display the current problem it is expecting a result for in the “Question” screen for the user to view.  |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-5 | Type: |
+| ID:FR-5 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to grade the difficulty of its questions/problems. |
+| **Rationale:** | This operational requirement is fundamental for the self-adjustment portion of the system, without the ability to do so it would be unable to adjust the difficulty of the problems to the user’s skill level. |
+| **Fit Criterion:** | An internal grading scheme, based upon the difficulty of the problem. |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-6 | Type: |
+| ID:FR-6 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to grade the skill of the user’s response to a given problem. |
+| **Rationale:** | This operational requirement is fundamental for the self-adjustment portion of the system, without the ability to do so it would be unable to determine the user’s skill level. |
+| **Fit Criterion:** | An internal grading scheme, based upon the concept graph and other internal logic.|
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-7 | Type: |
+| ID:FR-7 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to evaluate the user’s skill level.  |
+| **Rationale:** | Without the ability to determine the user’s skill level, the system would be unable to determine the difficulty of the next problem. |
+| **Fit Criterion:** | An internal grading scheme, based upon all the user’s previous solutions grades. |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-8 | Type: |
+| ID:FR-8 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to match the overall user’s skill level with the appropriate difficulty of the next problem to be provided. |
+| **Rationale:** | This is the fundamental self-adjustment component of the system, without it it would be unable to gradually increase the user’s understanding of the concepts. |
+| **Fit Criterion:** | A mapping correlation between the user’s evaluated skill level and the difficulty grade of the problems it has at its disposal.  |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-9 | Type: |
+| ID:FR-9 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The user must be able to create a program solution to the provided problem. |
+| **Rationale:** | Without the ability to do so the practice problems provided would not be answerable by the user.  |
+| **Fit Criterion:** | A basic Python IDE centred on the “Code” screen. |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-10 | Type: |
+| ID:FR-10 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The user must be able to execute a program solution to the provided problem. |
+| **Rationale:** | Without the ability to do so the user would be unable to test their solution. |
+| **Fit Criterion:** | A Python interpreter to execute the code.  |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-11 | Type: |
+| ID:FR-11 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The user must be able to commit a program solution to the provided problem. |
+| **Rationale:** | Without the ability to do so the system would be unable to evaluate the validity of the solution. |
+| **Fit Criterion:** | A Python interpreter to execute the code coupled with some mapping of the given solution to the expected answer.  |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-12 | Type: |
+| ID:FR-12 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to determine whether the user’s program solution is a valid solution to the problem it provided.  |
+| **Rationale:** | Without the user would be unable to determine whether their solution is correct, which would impede their ability to learn through the practice.  |
+| **Fit Criterion:** | Some internal mapping between the result of the solution’s execution to an expected correct answer for the problem. |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-13 | Type: |
+| ID:FR-13 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The user must be able to prompt the system for help in the “Help” screen. |
+| **Rationale:** | Allows the user to seek aid when stuck in a specific problem, or seek aid in understanding the relationship between a programming concept and the current problem.  |
+| **Fit Criterion:** | Buttons within the “Help” screen, labelled with relation to a concept used in the current problem. |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-14 | Type: |
+| ID:FR-14 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to provide the correct tutorial for the prompted help. |
+| **Rationale:** | Allows the user the ability to view their sought aid/help with the specific concept they need help in. |
+| **Fit Criterion:** | A pop-up with the provided tutorial for the concept within. |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-15 | Type: |
+| ID:FR-15 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to hierarchy map or graph the programming concepts of Python. |
+| **Rationale:** | Without this structure grading, the difficulty of the problem and the user’s solution would not be able to be correlated to each other, used in self-adjustment.  |
+| **Fit Criterion:** | An internal structure to scale the difficulty of the problem as well as behave as a hierarchy for the concepts used in the problem and user solution. |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-16 | Type: |
+| ID:FR-16 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to display the results of the user’s solution to the “Result” screen.  |
+| **Rationale:** | Without the ability to do so the user would be unable to personally test their solution. |
+| **Fit Criterion:** | A mapping between the execution of the user’s solution to a command-line interface in the “Result” screen. |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-17 | Type: |
+| ID:FR-17 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The user must be able to manually adjust the difficulty of the problems being provided by the system.   |
+| **Rationale:** | Provides the user with personal customizability. |
+| **Fit Criterion:** | A toggle/counter that can be incremented or decremented, which represents the difficulty setting that the system has assigned to the current problem. |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-18 | Type: |
+| ID:FR-18 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The user must be able to see all programming concepts related to the current problem.   |
+| **Rationale:** | Provides the user with an overview of the current question. |
+| **Fit Criterion:** | Labels listed/graphed in the “Help” screen. |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-19 | Type: |
+| ID:FR-19 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The user must be able to create an account. |
+| **Rationale:** | Without the ability to do so an individual user would not be able to track their progress across site visits or after they close the tab. |
+| **Fit Criterion:** | The system must store user information: username, password, progress, etc.  |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-20 | Type: |
+| ID:FR-20 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The user must be allowed to log in to their accounts if they wish to. |
+| **Rationale:** | Without the ability to do so the user would not have access to their progress.  |
+| **Fit Criterion:** | A simple login screen, which takes the user input, username and password, and has the system retrieve their account.  |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-21 | Type: |
+| ID:FR-21 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The user must be able to logout of their account. |
+| **Rationale:** | Without the ability to do so the user would be unable to switch accounts on a given device.  |
+| **Fit Criterion:** | A logout button within the user interface.  |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-22 | Type: |
+| ID:FR-22 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to retrieve the user’s information on the profile screen. |
+| **Rationale:** | Without the ability to do so the user would be unable to access their progress and information. |
+| **Fit Criterion:** | The system accesses and retrieves internal data for the user.  |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-23 | Type: |
+| ID:FR-23 | Type: Functional|
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to display the user’s information on the profile screen. |
+| **Rationale:** | Without the ability to do so the user would be unable to view their progress.  |
+| **Fit Criterion:** | The system formats and displays the retrieved account’s information. |
 | **Priority:** | **Supporting Material:** N/A|
 
-| ID:FR-24 | Type: |
+| ID:FR-24 | Type: Functional |
 | -----------| --------- |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to store user accounts.  |
+| **Rationale:** | Without the ability to do so the user would be unable to login or view their progress, making account creation pointless. |
+| **Fit Criterion:** | Accounts and account information must be stored in a database for retrieval in other functional requirements.  |
 | **Priority:** | **Supporting Material:** N/A|
 
 ## 3.3 Quality of Service
 ### 3.3.1 Performance Requirements
 
 **Speed and Latency**
-| ID:PR-1 | Type: |
+| ID:PR-1 | Type: Non-functional Requirements (Speed and Latency)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | The responsiveness of the menu is no greater than 3 seconds when transitioning from one web page to another. |
+| **Rationale:** | Having input delay on a menu slows down the effective learning rate of the user. |
+| **Fit Criterion:** | Use in-app logging to measure the amount of time to serve the desired web page. |
+| **Priority:** | High |
 
-| ID:PR-2 | Type: |
+| ID:PR-2 | Type: Non-functional Requirements (Speed and Latency)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | No end-to-end response time of a given API should exceed 3 seconds. |
+| **Rationale:** | Having a response delay slows down the effective learning rate of the user. |
+| **Fit Criterion:** | Use in-app logging to measure the response time of API. |
+| **Priority:** | Medium |
 
-| ID:PR-3 | Type: |
+| ID:PR-3 | Type: Non-functional Requirements (Speed and Latency)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | The input delay of the integrated python interpreter should not exceed 5ms. |
+| **Rationale:** | Having input delay on a menu slows down the effective learning rate of the user. |
+| **Fit Criterion:** | Use in-app logging to measure the delay of the python interpreter. |
+| **Priority:** | Medium |
 
-| ID:PR-4 | Type: |
+| ID:PR-4 | Type: Non-functional Requirements (Speed and Latency)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Queries to databases to retrieve question data and tutorial data should not exceed 3 seconds in response time. |
+| **Rationale:** | Having a response delay slows down the effective learning rate of the user. |
+| **Fit Criterion:** | Use in-app logging to measure the query response time. |
+| **Priority:** | Medium |
 
-| ID:PR-5 | Type: |
+| ID:PR-5 | Type: Non-functional Requirements (Speed and Latency)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Internal functions and processes (e.g. grading process) should not take more than 5 seconds to execute and complete in between sample questions. |
+| **Rationale:** | Having a response delay slows down the effective learning rate of the user. |
+| **Fit Criterion:** | Use in-app logging to measure the executing function time. |
+| **Priority:** | Low |
 
 **Precision or Accuracy**
-| ID:PR-6 | Type: |
+| ID:PR-6 | Type: Non-functional Requirements (Precision or Accuracy)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Output captured by the python interpreter must be a sequence of ASCII characters. |
+| **Rationale:** | The output will be compared to a stored value so the output must be readable for the comparison. |
+| **Fit Criterion:** | Store output in a String object. |
+| **Priority:** | Medium |
 
-| ID:PR-7 | Type: |
+| ID:PR-7 | Type:  Non-functional Requirements (Precision or Accuracy)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Comparison of code output and stored correct answers are considered equal by means of comparing as string values. |
+| **Rationale:** | To ensure only true correct answers are marked as correct and avoid any false sense of learning. |
+| **Fit Criterion:** | Use the string value comparison method. (Note: do not use reference comparison.) |
+| **Priority:** | Medium |
 
-| ID:PR-8 | Type: |
+| ID:PR-8 | Type:  Non-functional Requirements (Precision or Accuracy)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | The clickable button area must be exactly the size of the button’s displayed border. |
+| **Rationale:** | So the user doesn’t experience unexpected actions and transitions. |
+| **Fit Criterion:** | Use React components existing on click event handler. |
+| **Priority:** | High |
 
 **Robustness or Fault Tolerance**
-| ID:PR-9 | Type: |
+| ID:PR-9 | Type: Non-functional Requirements (Robustness or Fault Tolerance)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | When an error is thrown to the user the error code should be displayed along with a meaningful description of the error. |
+| **Rationale:** | A meaningful description can indicate to a user if the error was thrown on the client-side (for them to possibly fit) or server-side. |
+| **Fit Criterion:** | When using throw statements in code, include a description of the context the error was thrown in. |
+| **Priority:** | High |
 
-| ID:PR-10 | Type: |
+| ID:PR-10 | Type: Non-functional Requirements (Robustness or Fault Tolerance)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Commands executed in the python interpreter do not crash and freeze the functionality of the interpreter. |
+| **Rationale:** | If the interpreter cannot handle a set of commands the user will be more inclined to use a system interpreter instead of the app. |
+| **Fit Criterion:** | Use a ping to detect the responsiveness of the python interpreter. |
+| **Priority:** | High |
 
-| ID:PR-11 | Type: |
+| ID:PR-11 | Type: Non-functional Requirements (Robustness or Fault Tolerance)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | In the result of a crash, users completed problems and progress is not lost. |
+| **Rationale:** | If previously completed you have learned the concept and that real learning progress is not lost if the app crashes. |
+| **Fit Criterion:** | Save/upload user progress to the data store after a problem is completed successfully. |
+| **Priority:** | High |
 
 **Capacity:**
-| ID:PR-12| Type: |
+| ID:PR-12| Type: Non-functional Requirements (Capacity)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | The system should serve exactly one sample problem to a given user at a single time. |
+| **Rationale:** | Effective learning comes in simple incremental goals. Limiting the problems to one at a time realizes these incremental goals. |
+| **Fit Criterion:** | Use in-app logic to track the state and if a problem is currently displayed or not. |
+| **Priority:** | Very high |
 
-| ID:PR-13 | Type: |
+| ID:PR-13 | Type: Non-functional Requirements (Capacity)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | The system should allow exactly one user to be signed in at a given time on a given device. |
+| **Rationale:** | The purpose of the app is directed towards independent learning and not group learning. |
+| **Fit Criterion:** | Use in-app logic to track the state and if a user is signed in or not. |
+| **Priority:** | Very high |
 
 **Scalability and Extensibility:**
-| ID:PR-14 | Type: |
+| ID:PR-14 | Type: Non-functional Requirements (Scalability and Extensibility)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Increasing the cloud resources behind the app should not lower the performance of the app. |
+| **Rationale:** | The reason to allocate more resources is for improved performance. |
+| **Fit Criterion:** | Compare response times pre and post resource upgrade. |
+| **Priority:** | Very high |
 
-| ID:PR-15 | Type: |
+| ID:PR-15 | Type: Non-functional Requirements (Scalability and Extensibility) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Ability to add features and functionality as React components. |
+| **Rationale:** | As development cycles happen the goal is to increase the functionality and features of the app. |
+| **Fit Criterion:** | Through component-based design and natural architecture of React. |
+| **Priority:** | Very High |
 
 **Longevity:**
-| ID:PR-16 | Type: |
+| ID:PR-16 | Type: Non-functional Requirements (Longevity)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Ability to stay open on a web page for at least 2 hours straight. |
+| **Rationale:** | Labs during 1MD3 may be 2 hours long so the app should last the entire lab. |
+| **Fit Criterion:** | Measure elapsed time through in-app logging. |
+| **Priority:** | High |
 
 ### 3.3.2 Security Requirements
-| ID:SR- | Type: |
+| ID:SR-1 | Type: Non-functional Requirements (Security)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Commands executed in python interpreter cannot access system files on the user’s machine. |
+| **Rationale:** | The app is browser-based and has no business interacting with the user’s system. |
+| **Fit Criterion:** | Use standard security conventions. |
+| **Priority:** | Very high |
 
-| ID:SR- | Type: |
+| ID:SR-2 | Type: Non-functional Requirements (Security)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Stored user data can only be accessed through our own backend through a secure connection. |
+| **Rationale:** | So unauthorized personnel cannot obtain user data. |
+| **Fit Criterion:** | Use standard security conventions. |
+| **Priority:** | Very high |
 
-| ID:SR- | Type: |
+| ID:SR-3 | Type: Non-functional Requirements (Security) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | User data shall not be sent over HTTP without encryption. |
+| **Rationale:** | To prevent data from being stolen unauthorized users intercepting packets. |
+| **Fit Criterion:** | Encrypt data before building and sending any API calls over HTTP. |
+| **Priority:** | Very high |
 
 ### 3.3.3 Reliability and Availability Requirements
-| ID:RAR- | Type: |
+| ID:RAR-1 | Type: Non-functional Requirements (Reliability and Availability)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | The system should be available to public users unless it is scheduled downtime for maintenance. |
+| **Rationale:** | The system should only be unavailable if it is intentionally made unavailable. |
+| **Fit Criterion:** | Use hosting service to ensure full availability. |
+| **Priority:** | High |
 
-| ID:RAR- | Type: |
+| ID:RAR-2 | Type: Non-functional Requirements (Reliability and Availability)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Any errors or crashes fatal to the system should be repaired by shutting down and restarting each service. |
+| **Rationale:** | Turning it off and back on again is go-to troubleshooting. |
+| **Fit Criterion:** | Services startup in a safe state and perform health checks. |
+| **Priority:** | High |
 
 ### 3.3.4 Operational and Environmental Requirements
 
 **Release Requirements**
-| ID:OER- | Type: |
+| ID:OER-1 | Type: Non-functional Requirements (Release)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | The app should be supported using recent versions of Google Chrome, Safari, Firefox, and Microsoft Edge. |
+| **Rationale:** | Support the most popular browser to coincide with availability goals. |
+| **Fit Criterion:** | Check the users running version of browser.|
+| **Priority:** | Very high |
 
 **Expected Physical Environment**
 _There is no expected physical environment for this project._
 
 **Adaptability Requirements**
-| ID:OER- | Type: |
+| ID:OER-2 | Type: Non-functional Requirements (Adaptability)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Ability to update the python interpreter to the newest version available. |
+| **Rationale:** | Updates to programming language happen and the integrated interpreter must update with that to stay relevant. |
+| **Fit Criterion:** | Compare Python interpreter version against the most recent stable version. |
+| **Priority:** | High |
 
 **Cultural Requirements:**
-| ID:CR- | Type: |
+| ID:CR-1 | Type: Non-functional Requirements (Cultural)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
 | **Description:** | konnichiwa |
@@ -681,69 +700,69 @@ _There is no expected physical environment for this project._
 
 ## 3.4 Compliance
 
-| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| ID:CO-1 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | The game must not purposefully offend/discriminate against any cultural or religious group |
+| **Rationale:** | No cultural or religious group should be offended or discriminated against |
+| **Fit Criterion:** | Controversial content is not used nor displayed to the players |
+| **Priority:** | High |
 
-| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| ID:CO-2 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | The website shall adhere to all requirements of the Accessibility for Ontarians with Disabilities Act (AODA) by meeting the WCAG 2.0 Level AA guidelines |
+| **Rationale:** | Must be followed or else face legal action |
+| **Fit Criterion:** | The websites must follow the guidelines imposed by WCAG 2.0 Level AA |
+| **Priority:** | Very high |
 
-| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| ID:CO-3 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Any and all personal information that is stored will comply with “Freedom of Information and Protection of Privacy Act” (FIPPA), this is Ontario-focused would change to have to allow GDPR, CCPA and more in the case the website is accessible to global users |
+| **Rationale:** | Must be followed or else some legal actions or fines may be taken |
+| **Fit Criterion:** | All standards are followed |
+| **Priority:** | High |
 
-| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| ID:CO-4 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Shall adhere to standards set by the professors and the teaching assistant |
+| **Rationale:** | The university, professor and teaching assistants expect these standards to be followed.  |
+| **Fit Criterion:** | All standards are followed |
+| **Priority:** | High |
 
-| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| ID:CO-5 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Comply with all terms and conditions of the Creative Commons license |
+| **Rationale:** | Any entity that does not comply with the terms and conditions of the Creative Commons license is subject to legal action |
+| **Fit Criterion:** | The project follows all terms and conditions outlined by the Creatives Commons License guidelines |
+| **Priority:** | High |
 
-| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| ID:CO-6 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Adhere to all terms and conditions set out by the course and McMaster University’s Academic Integrity regulations |
+| **Rationale:** | The conditions and terms set by McMaster must be satisfied to ensure successful completion of the course |
+| **Fit Criterion:** | The project follows all terms and conditions outlined by McMaster and the course |
+| **Priority:** | Very high |
 
-| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| ID:CO-7 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Adhere to all terms and conditions set by third-party products (Sculpt IO, frameworks, etc) |
+| **Rationale:** | Third-party assets can have various requirements to use them in projects |
+| **Fit Criterion:** | The product will follow all terms of usage and referencing for third party products |
+| **Priority:** | High |
 
-| ID:CO- | Type: Non-functional Requirements (Compliance) |
+| ID:CO-8 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
+| **Description:** | Adhere to all terms and conditions set by third-party products (Sculpt IO, frameworks, etc) |
+| **Rationale:** | Third-party assets can have various requirements to use them in projects |
+| **Fit Criterion:** | The product will follow all terms of usage and referencing for third party products |
+| **Priority:** | High |
 
 ## 3.5 Design and Implementation
 ### 3.5.1 Installation
@@ -768,30 +787,24 @@ The main cost would entail the price of hosting the site. This will be taken car
 
 | Tasks | Date | Components |
 | ----- | ---- | ---------- |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Requirements Doc | Oct-19 | Software Requirements Spec |
+| Problem set Part 1 | Oct-24 | Create a database and add problems to it as well as their solutions |
+| Prototype | Oct-28 | Develop basic working demo with a couple of problems and problem page |
+| Concept Map Part 1 | Nov-8 | Define the concept map structure and add some basic concepts to it |
+| Design | Nov-18 | Complete home page with links to get to problems page |
+| Problem difficulty assessment Revision 1 | Nov-26 | Create an algorithm for assessing the difficulty of problem |
+| Prototype 2.0 | TBA | Develop a home page with problems that have a difficulty level|
+| Account login | Dec-30 | Backend and frontend complete to allow users to login |
+| Dynamic difficulty adjustment | Jan-5 | Program a dynamic difficulty adjustment that analyzes users past results and chooses a problem based on their prior experiences |
+| Problem set Part 2 | Jan-11 | Create questions for every concept as well as their solutions |
+| Concept Map Part 2 | Jan-17 | Concepts map been fleshed out, added to include basic programming concepts |
+| Concepts definition | Jan-30 | Create videos or pages describing programming concepts (loops, recursions, data structures, etc.)|
+| Step by step walkthrough | Feb-8 | Show step by step walkthrough for problems by breaking down solutions for the problem |
+| Code freeze | Mar-3 | All features and code to go in now |
+| System Testing | Mar-8 | Test the whole system to find bugs |
+| Bug Fix | Mar-27 | Fix bugs and issues with the product |
+| Showcase Slides | Apr-3 | Complete slides and work distribution for showcase |
+| Showcase | Apr-8 | Present at showcase |
 _dates are an estimate and are expected to change throughout the course of the year_
 
 # 4 Verification
