@@ -85,11 +85,12 @@ render():
 #### Template Module 
 GNavbar
 #### Uses
-None
+-React
+-ReactStrap
 
 #### Syntax
 #### Exported Constants
-None
+GNavbar
 
 #### Exported Types
 None
@@ -100,7 +101,7 @@ None
 | GNavbar |  | GNavbar |  |
 #### Semantics
 #### State Variables
-document: *DOM Object*
+- useState from React.JS
 
 #### State Invariant
 None
@@ -109,9 +110,121 @@ None
 None
 
 #### Access Routine Semantics
-new GNavbar():
- - output: out := self.
- - transitions: document := Composes the navigation bar of the IDE page.
+GNavbar():
+ - output: out := navbar React code.
+
+### Question Module
+#### Template Module 
+Question
+#### Uses
+- React
+- ReactStrap
+
+
+#### Syntax
+#### Exported Constants
+Question
+
+#### Exported Types
+None
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| Question |  | Question |  |
+| getQuestion | questionID | question.Text |  |
+| getQuestionTestCases | questionID | question.testCases |  |
+#### Semantics
+#### State Variables
+- questionID
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+Question():
+ - output: out := question React code.
+getQuestion(questionID)
+    - Out := question.text
+getQuestionTestCases(questionID)
+    - Out := question.testCases
+
+### GList Module
+#### Template Module 
+GList
+#### Uses
+- React
+- ReactStrap
+
+
+#### Syntax
+#### Exported Constants
+GList
+
+#### Exported Types
+None
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| GList | Titles | GList|  |
+| populateList | Titles | GList|  |
+#### Semantics
+#### State Variables
+None
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+GList():
+ - output: out := list React code.
+populateList(titles): 
+- Out := A list the titles populated 
+
+### TestCases Module
+#### Template Module 
+TestCases
+#### Uses
+- React
+- ReactStrap
+
+
+#### Syntax
+#### Exported Constants
+TestCases
+
+#### Exported Types
+None
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| TestCases |  | TestCases|  |
+| getTestCases | questionID  | question.testCases|  |
+#### Semantics
+#### State Variables
+questionID
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+TestCases():
+- Out := test case React code.
+
+getTestCases(id)
+- Out := Test cases for the question.
+
 
 ### Skulpt Module
 
