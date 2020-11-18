@@ -690,17 +690,7 @@ _There is no expected physical environment for this project._
 | **Priority:** | High |
 
 **Cultural Requirements:**
-| ID:CR-1 | Type: Non-functional Requirements (Cultural)|
-| -----------| --------- |
-| **Related PUC: N/A** | Originator: Afzal Chishti |
-| **Description:** | konnichiwa |
-| **Rationale:** | juuban |
-| **Fit Criterion:** | hinataShoyou |
-| **Priority:** | |
-
-## 3.4 Compliance
-
-| ID:CO-1 | Type: Non-functional Requirements (Compliance) |
+| ID:CR-1 | Type: Non-functional Requirements (Cultural) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
 | **Description:** | The game must not purposefully offend/discriminate against any cultural or religious group |
@@ -708,7 +698,8 @@ _There is no expected physical environment for this project._
 | **Fit Criterion:** | Controversial content is not used nor displayed to the players |
 | **Priority:** | High |
 
-| ID:CO-2 | Type: Non-functional Requirements (Compliance) |
+## 3.4 Compliance
+| ID:CO-1 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
 | **Description:** | The website shall adhere to all requirements of the Accessibility for Ontarians with Disabilities Act (AODA) by meeting the WCAG 2.0 Level AA guidelines |
@@ -716,7 +707,7 @@ _There is no expected physical environment for this project._
 | **Fit Criterion:** | The websites must follow the guidelines imposed by WCAG 2.0 Level AA |
 | **Priority:** | Very high |
 
-| ID:CO-3 | Type: Non-functional Requirements (Compliance) |
+| ID:CO-2 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
 | **Description:** | Any and all personal information that is stored will comply with “Freedom of Information and Protection of Privacy Act” (FIPPA), this is Ontario-focused would change to have to allow GDPR, CCPA and more in the case the website is accessible to global users |
@@ -724,7 +715,7 @@ _There is no expected physical environment for this project._
 | **Fit Criterion:** | All standards are followed |
 | **Priority:** | High |
 
-| ID:CO-4 | Type: Non-functional Requirements (Compliance) |
+| ID:CO-3 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
 | **Description:** | Shall adhere to standards set by the professors and the teaching assistant |
@@ -732,7 +723,7 @@ _There is no expected physical environment for this project._
 | **Fit Criterion:** | All standards are followed |
 | **Priority:** | High |
 
-| ID:CO-5 | Type: Non-functional Requirements (Compliance) |
+| ID:CO-4 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
 | **Description:** | Comply with all terms and conditions of the Creative Commons license |
@@ -740,7 +731,7 @@ _There is no expected physical environment for this project._
 | **Fit Criterion:** | The project follows all terms and conditions outlined by the Creatives Commons License guidelines |
 | **Priority:** | High |
 
-| ID:CO-6 | Type: Non-functional Requirements (Compliance) |
+| ID:CO-5 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
 | **Description:** | Adhere to all terms and conditions set out by the course and McMaster University’s Academic Integrity regulations |
@@ -748,7 +739,7 @@ _There is no expected physical environment for this project._
 | **Fit Criterion:** | The project follows all terms and conditions outlined by McMaster and the course |
 | **Priority:** | Very high |
 
-| ID:CO-7 | Type: Non-functional Requirements (Compliance) |
+| ID:CO-6 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
 | **Description:** | Adhere to all terms and conditions set by third-party products (Sculpt IO, frameworks, etc) |
@@ -756,7 +747,7 @@ _There is no expected physical environment for this project._
 | **Fit Criterion:** | The product will follow all terms of usage and referencing for third party products |
 | **Priority:** | High |
 
-| ID:CO-8 | Type: Non-functional Requirements (Compliance) |
+| ID:CO-7 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
 | **Description:** | Adhere to all terms and conditions set by third-party products (Sculpt IO, frameworks, etc) |
