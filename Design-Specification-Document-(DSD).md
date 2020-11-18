@@ -247,11 +247,94 @@ new TestingSubmit():
  - output: out := self
  - transitions: document := Comparison between expected answer and witten solution.
 
+render():
+ - output: out := Front-end HTML constituting the passing or failing of a solution based upon the comparison to an expected answer.
+
 getElementById(*string*: id):
  - output: out := First *Object* with the specified ID.
 
 getAnswer(*int*: id):
  - output: out:= The expected answer of a given question retrieved using that question's specific *id*.
+
+### IDE Module
+#### Template Module inherits Question Orchastrator, Skulpt, MyCodeMirror, Header, GNavbar, and TestingSubmit Modules
+IDE
+#### Uses
+Question Orchastrator Module
+
+Header Module
+
+GNavbar Module
+
+Skulpt Module
+
+MyCodeMirror Module
+
+TestingSubmit Module
+
+#### Syntax
+#### Exported Constants
+None
+
+#### Exported Types
+None
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| IDE |  | IDE |  |
+#### Semantics
+#### State Variables
+document: *DOM Object*
+
+codeInput: *string*
+
+codeOutput: *string*
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+new IDE():
+ - output: out := self
+ - transitions: document := The User Interface portion of the project.
+
+Header():
+ - transitions: document := Composes the header of the IDE page.
+
+GNavbar():
+ - transitions:  document := Composes the navigation bar of the IDE page.
+
+Skulpt():
+ - transitions: document := Displays output of written Python when prompted to. 
+
+MyCodeMirror():
+ - transitions: document := Appends convenient and user friendly UI elements to the code editor component of the IDE page.
+
+TestingSubmit():
+ - transition: document := Displays a comparison between the written solution and the question's expected answer.
+
+getQuestion(id):
+ - output: out := Question object with specific ID.
+
+getHelp(id):
+ - output: out := Help relating to question with ID.
+
+getAnswer(id):
+ - output: out := Stored output answer to question with ID.
+
+getEasierQuestion(id, concept, UserState):
+ - output: out := Easier question in concept that the user has not already completed.
+
+getHarderQuestion(id, concept, UserState):
+ - output: out := Harder question in concept that the user has not already completed.
+
+getQuestions(concept):
+ - output: out := List of question IDs that pertain to a specific concept.
+
 
 ### User State Module
 
