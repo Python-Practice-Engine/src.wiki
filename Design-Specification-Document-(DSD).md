@@ -12,7 +12,7 @@ There are a ton of changes that could occur in the future for the product. This 
 | 6 | Database Schema | New columns/values may want to be added to the problem schema such as likes, dislikes, comments on the difficulty of the problem, etc | N/A
 | 7 | Database Version Updates | Updating to new versions of MySQL which is released every 3 months to ensure have access to the latest features | N/A
 
-The most likely change in the future would be to implement a user login and registration system which would be useful for storing user data. It is however a feature that Dr.Browne explicitly stated as being a low priority for the product in the timeline of the year. This requirement correlates to [Functional Requirement 19 to 24    ](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) in the SRS document. A rather important feature of the application is the concept map which will constantly have minor changes to address the topic progression and comments and feedback. These changes would include the addition of concepts or the separation of concepts such as separating the topic of loops into for and while loops. This change correlates to the [functional requirement 15](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) in the SRS document. In addition, a likely change would be to alter the database schema to add new columns to each database over time such as one for the number of likes or dislikes for a problem. On the topic of databases, another anticipated changes would be to update to the newest version of the database as the current version of MySQL is supported until 2026 yet there are constant releases which are released every 3 months.  
+The most likely change in the future would be to implement a user login and registration system which would be useful for storing user data. It is however a feature that Dr.Browne explicitly stated as being a low priority for the product in the timeline of the year. This requirement correlates to [Functional Requirement 19 to 24    ](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) in the SRS document. A rather important feature of the application is the concept map which will constantly have minor changes to address the topic progression and comments and feedback. These changes would include the addition of concepts or the separation of concepts such as separating the topic of loops into for and while loops. This change correlates to the [functional requirement 15](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) in the SRS document. In addition, a likely change would be to alter the database schema to add new columns to each database over time such as one for the number of likes or dislikes for a problem. On the topic of databases, another anticipated change would be to update to the newest version of the database as the current version of MySQL is supported until 2026 yet there are constant releases that are released every 3 months.  
 
 ### Algorithms
 A very common change would be the change of any and all algorithms that are in the application to improve the efficiency, correctness, etc while also adding a few algorithms in the future.
@@ -23,9 +23,9 @@ One such case would be how our grading of the difficulty of a question occurs as
 | Number | Name | Rationale &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | SRS Link |
 | --- | ---- | --------- | -------- | 
 | 1 | Changing database | Would result in countless hours where the code would need to be adapted to new syntax prior to even talking about how this would result in terms of the loss of the features. In addition, MySQL is known to be one of the fastest DBMS and is known to be faster with read-only commands which will be what the majority of users do throughout their interactions | [Performance Requirement 4](https://github.com/Python-Practice-Engine/src/wiki/SRS#33-quality-of-service)
-| 2 | Changing codebase | Performance of React is fantastic due to it's virtual DOM which Vue and Angular both don't have. In addition, Dr.Browne explicitly stated he doesn't want application to be coded in Angular and with the much larger support for React, it is an easy choice | [Performance Requirement 1](https://github.com/Python-Practice-Engine/src/wiki/SRS#33-quality-of-service)
+| 2 | Changing codebase | Performance of React is fantastic due to its virtual DOM which Vue and Angular both don't have. In addition, Dr.Browne explicitly stated he doesn't want the application to be coded in Angular and with the much larger support for React, it is an easy choice | [Performance Requirement 1](https://github.com/Python-Practice-Engine/src/wiki/SRS#33-quality-of-service)
 | 3 | Changing hosting service | Amazon is the clear market leader in cloud with its enormous list of services and resources making it easy to work with and find resources or support for our every problem | N/A
-| 4 | Changing underlying structure | Docker has changed how industries create applications and deploy them, it is a very recent shift in market over past 5 years. It is well supported by countless services and has numerous benefits, the most important to us would be the ease of scaling particular services which would be useful to us for scaling our database service. Docker also makes microservice architecture much easier and microservice architecture is the general manner that applications should be developed nowadays | N/A |
+| 4 | Changing underlying structure | Docker has changed how industries create applications and deploy them, it is a very recent shift in the market over the past 5 years. It is well supported by countless services and has numerous benefits, the most important to us would be the ease of scaling particular services which would be useful to us for scaling our database service. Docker also makes microservice architecture much easier and microservice architecture is the general manner that applications should be developed nowadays | N/A |
 
 While in the prior section, there were numerous changes that are likely to occur, there are also some changes that are rather unlikely to occur due to numerous reasons from the financial costs, development cost, and more. Some of these changes include items such as changing the database technology from MySQL to any other type. Changing the database type would result in countless occasions where the code would need to be adapted for the new syntax of the new technology. Another change that would be infeasible would be to change the code base of React, NodeJS, Express to any other form such as using Angular or Vue. Doing such a thing would be a massive undertaking and would be extremely time-consuming as it would result in redoing a large share of the total code. Another unlikely change would be to move away from hosting on AWS as the application uses a ton of Amazon services and deploying on another service such as Azure, Cloud would result in tons of services needing to also be altered to work with new hosting service. Furthermore, changing the underlying structure of using docker containers is unlikely to change, as it is a relatively new way to develop applications that are only now being incorporated into enterprises globally. Docker containers provide an easy manner to test, ship, and then deploy code on production. Furthermore with Docker and the fact that the application is being developed in a microservice architecture instead of a monolithic as it allows the scaling of microservices individually. 
 ## Concepts
@@ -34,15 +34,84 @@ While in the prior section, there were numerous changes that are likely to occur
 ### Module Secrets
 | Modules     |    Secrets    |  Traceability |
 |-------------|:-------------:|------:|
+| Header | Provides an interface to login and logout of the site. | [functional requirement 24](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
+| GNavbar | Provides an interface to navigate the project site. | [useability requirements: learnability & accessability](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) |
 | IDE         | Provides a bridge connection between the Python code relevant modules and the front-end/UI modules.  | [In-Browser IDE](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) & [functional requirement 9](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
 | Skulpt      | Compiles Python code into Javascript while also providing a suitable runtime environment for the code execution. | [Dependency](https://github.com/Python-Practice-Engine/src/wiki/SRS#25-assumptions-and-dependencies) & [functional requirements 10 & 15](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
 | MyCodeMirror | Provides UI standard elements for the code editor portion of the IDE, elements such as a number line, Python syntax highlighting, etc. |    [Interface](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) |
-| Question Orchestrator | Provides an interface to get information from question database. |  |
+| Question Orchestrator | Provides an interface to get information from the question database. |  |
 | TestingSubmit | Provides a method by which the user can compare their solution to an expected answer for the question by submitting their code. |    [functional requirements 11 & 12](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
 | User State | Tracks the state of the user between services. Contains current question data, understood concepts, and completed questions. |  |
 
 
 ### Modules Interface Specification (MIS)
+
+### Header Module
+#### Template Module 
+Header
+#### Uses
+None
+
+#### Syntax
+#### Exported Constants
+None
+
+#### Exported Types
+None
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| Header |  | Header |  |
+#### Semantics
+#### State Variables
+document: *DOM Object*
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+new Header():
+ - output: out := self.
+ - transitions: document := Composes the header of the IDE page.
+
+render():
+ - output: out := Front-end HTML constituting the header of the IDE page.
+
+### GNavbar Module
+#### Template Module 
+GNavbar
+#### Uses
+None
+
+#### Syntax
+#### Exported Constants
+None
+
+#### Exported Types
+None
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| GNavbar |  | GNavbar |  |
+#### Semantics
+#### State Variables
+document: *DOM Object*
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+new GNavbar():
+ - output: out := self.
+ - transitions: document := Composes the navigation bar of the IDE page.
 
 ### Skulpt Module
 
