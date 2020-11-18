@@ -37,6 +37,9 @@ While in the prior section, there were numerous changes that are likely to occur
 | IDE         | Provides a bridge connection between the Python code relevant modules and the front-end/UI modules.  | [TODO](https://github.com/Python-Practice-Engine/src/wiki/SRS) |
 | Skulpt      | Compiles Python code into Javascript while also providing a suitable runtime environment for the code execution. | [TODO](https://github.com/Python-Practice-Engine/src/wiki/SRS) |
 | Code Mirror | Provides UI standard elements for the code editor portion of the IDE, elements such as a number line, Python syntax highlighting, etc. |    [TODO](https://github.com/Python-Practice-Engine/src/wiki/SRS) |
+| Question Orchestrator | Provides an interface to get information from question database. |  |
+| User State | Tracks the state of the user between services. Contains current question data, understood concepts, and completed questions. |  |
+
 
 ### Modules Interface Specification (MIS)
 
@@ -144,6 +147,135 @@ getElementById(*string*: id):
 CodeMirror(*HTMLElement*: textArea, *optional config:* configObj):
  - output: out := CodeMirror code editior instance.
 
+### Question Orchestrator Module
+
+#### Template Module 
+Question Orchestrator
+
+#### Uses
+None
+
+#### Syntax
+#### Exported Constants
+None
+
+#### Exported Types
+*Question* = {
+			id: *int*,
+			desc: *string*,
+			concept: *string*,
+			difficulty: *string*
+			}
+			
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| getQuestion | *int* | *Question* |  |
+| getHelp | *int* | *string* |  |
+| getAnswer | *int* | *string* |  |
+| getEasierQuestion | *int*, *string*, *Userstate* | *Question* |  |
+| getHarderQuestion | *int*, *string*, *Userstate* | *Question* |  |
+| getQuestions | *string* | *[int]* |  |
+
+#### Semantics
+#### State Variables
+db: *string*
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+
+connect(db):
+ - transition: db := connects to Questions DB.
+
+getQuestion(id):
+ - output: out := Question object with specific ID.
+
+getHelp(id):
+ - output: out := Help relating to question with ID.
+
+getAnswer(id):
+ - output: out := Stored output answer to question with ID.
+
+getEasierQuestion(id, concept, UserState):
+ - output: out := Easier question in concept that the user has not already completed.
+
+getHarderQuestion(id, concept, UserState):
+ - output: out := Harder question in concept that the user has not already completed.
+
+getQuestions(concept):
+ - output: out := List of question IDs that pertain to a specific concept.
+
+### User State Module
+
+#### Template Module 
+User State
+
+#### Uses
+Concept Graph
+Question
+
+#### Syntax
+#### Exported Constants
+None
+
+#### Exported Types
+UserState
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| UserState |  | UserState |  |
+| setQuestionsState | *Question* | void |  |
+| learned | *string* | void |  |
+| completedQuestion | *int* | void |  |
+| setAnswer | *string* | void |  |
+
+#### Semantics
+#### State Variables
+questionID: *int*
+
+questionDesc: *string*
+
+questionConcept: *string*
+
+questionDiff: *string*
+
+answer: *string*
+
+learningGraph: *Concept Graph*
+
+completedQuestions: *[int]*
+
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+new UserState():
+ - output: out := self
+ - transitions: questionID, questionConcept, questionDiff, answer, learningGraph, completedQuestions
+
+setQuestionsState(question):
+ - transitions: questionID = question.id; questionDesc = question.desc; questionConcept = question.concept; questionDiff = question.difficulty;
+
+learned(concept):
+ - transition: learningGraph := learningGraph.add(concept)
+
+completedQuestion(id):
+ - transition: completedQuestions := completedQuestions.append(id)
+
+setAnswer(ans):
+ - transition: answer := ans
+
 ### Problem Recommendation Module
 
 #### Template Module 
@@ -157,7 +289,12 @@ UserState, ProficiencyMap
 None
 
 #### Exported Types
-Question = { id: int, desc: string, concept: string, difficulty: string }
+*Question* = {
+			id: *int*,
+			desc: *string*,
+			concept: *string*,
+			difficulty: *string*
+			}
 
 #### Exported Access Programs
 | Routine name | In |  Out |  Exceptions |
@@ -195,7 +332,7 @@ getQuestions(concept, difficulty):
 User Skill Evaluation Algorithm
 
 #### Uses
-UserState 
+UserState
 
 #### Syntax
 #### Exported Constants
@@ -211,7 +348,7 @@ ProficiencyMap = {key: _string_, value: _int_}
 #### Semantics
 #### State Variables
 ProficiencyMap = {key: _string_, value: _int_}
-
+UserState //should that be included?
 #### State Invariant
 None
 
@@ -219,11 +356,13 @@ None
 None
 
 #### Access Routine Semantics
-
 evaluateProficiency():
  - output: ProficiencyMap := updates the proficiency map to show user's updated skill level
 
+
 ## SRS Changes
+
+- Introduction of UserState to track progress of the user between stateless services.
 
 ## Dependencies 
 
