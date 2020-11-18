@@ -20,7 +20,7 @@ One such case would be how our grading of the difficulty of a question occurs as
 
 
 ## Unlikely Changes
-| Number | Name | Rationale &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | SRS Link |
+| # | Name | Rationale &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | SRS Link |
 | --- | ---- | --------- | -------- | 
 | 1 | Changing database | Would result in countless hours where the code would need to be adapted to new syntax prior to even talking about how this would result in terms of the features loss. In addition, MySQL is known to be one of the fastest DBMS and is known to be faster with read-only commands which will be what the majority of users do throughout their interactions | [Performance Requirement 4](https://github.com/Python-Practice-Engine/src/wiki/SRS#33-quality-of-service)
 | 2 | Changing codebase | Performance of React is fantastic due to it's virtual DOM which Vue and Angular both don't have. In addition, Dr.Browne explicitly stated he doesn't want application to be coded in Angular and with the much larger support for React, it is an easy choice | [Performance Requirement 1](https://github.com/Python-Practice-Engine/src/wiki/SRS#33-quality-of-service)
