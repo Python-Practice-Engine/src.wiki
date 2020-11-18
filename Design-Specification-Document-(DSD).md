@@ -338,6 +338,8 @@ MyCodeMirror Module
 
 TestingSubmit Module
 
+UserState Module
+
 #### Syntax
 #### Exported Constants
 None
@@ -453,7 +455,7 @@ setAnswer(ans):
 Problem Recommendation Algorithm
 
 #### Uses
-UserState, ProficiencyMap
+UserState, ProficiencyMap, QuestionOrchestrator
 
 #### Syntax
 #### Exported Constants
