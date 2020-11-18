@@ -38,7 +38,7 @@ While in the prior section, there were numerous changes that are likely to occur
 | Skulpt      | Compiles Python code into Javascript while also providing a suitable runtime environment for the code execution. | [Dependency](https://github.com/Python-Practice-Engine/src/wiki/SRS#25-assumptions-and-dependencies) & [functional requirements 10 & 15](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
 | MyCodeMirror | Provides UI standard elements for the code editor portion of the IDE, elements such as a number line, Python syntax highlighting, etc. |    [Interface](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) |
 | Question Orchestrator | Provides an interface to get information from question database. |  |
-| TestingSubmit | Provides a method by which the user can compare their solution to an expected answer for the question. |    [functional requirements 11 & 12](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
+| TestingSubmit | Provides a method by which the user can compare their solution to an expected answer for the question by submitting their code. |    [functional requirements 11 & 12](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
 | User State | Tracks the state of the user between services. Contains current question data, understood concepts, and completed questions. |  |
 
 
