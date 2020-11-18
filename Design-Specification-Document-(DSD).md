@@ -389,8 +389,7 @@ TestingSubmit():
 User State
 
 #### Uses
-Concept Graph
-Question
+ProficiencyMap
 
 #### Syntax
 #### Exported Constants
@@ -420,7 +419,7 @@ questionDiff: *string*
 
 answer: *string*
 
-learningGraph: *Concept Graph*
+learningGraph: * ProficiencyMap*
 
 completedQuestions: *[int]*
 
