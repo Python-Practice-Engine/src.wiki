@@ -277,6 +277,8 @@ setAnswer(ans):
  - transition: answer := ans
 ## SRS Changes
 
+- Introduction of UserState to track progress of the user between stateless services.
+
 ## Dependencies 
 
 ## Significant Design 
