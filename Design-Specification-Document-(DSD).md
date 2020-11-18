@@ -144,6 +144,85 @@ getElementById(*string*: id):
 CodeMirror(*HTMLElement*: textArea, *optional config:* configObj):
  - output: out := CodeMirror code editior instance.
 
+### Problem Recommendation Module
+
+#### Template Module 
+Problem Recommendation Algorithm
+
+#### Uses
+UserState, ProficiencyMap
+
+#### Syntax
+#### Exported Constants
+None
+
+#### Exported Types
+Question = { id: int, desc: string, concept: string, difficulty: string }
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| ProblemRecommendation |  | Problem |  |
+#### Semantics
+#### State Variables
+
+question: *Question*
+db: *string*
+concept: *string*
+difficulty: *string*
+
+#### State Invariant
+None
+
+#### Assumptions
+User has done at least one problem on the site so the algorithm has some data to be based on
+
+#### Access Routine Semantics
+
+connect(db):
+- transition: db := connects to Questions DB
+
+recommend():
+ - transition: concept, difficulty := retrieves a concept and difficulty level after evaluating using UserState and proficiencyMap
+
+
+getQuestions(concept, difficulty):
+ - output: question := Retrieve a question that pertains to both the concept and difficulty level
+
+### User Skill Evaluation Module
+
+#### Template Module 
+User Skill Evaluation Algorithm
+
+#### Uses
+UserState 
+
+#### Syntax
+#### Exported Constants
+None
+
+#### Exported Types
+ProficiencyMap = {key: _string_, value: _int_}
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| EvaluateSkillLevel | UserState | ProficiencyMap |  |
+#### Semantics
+#### State Variables
+ProficiencyMap = {key: _string_, value: _int_}
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+
+evaluateProficiency():
+ - output: ProficiencyMap := updates the proficiency map to show user's updated skill level
+
 ## SRS Changes
 
 ## Dependencies 
