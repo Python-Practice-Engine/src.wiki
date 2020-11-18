@@ -298,7 +298,7 @@ Below are some of the tools that will be used throughout the project.
 - Skulpt
 - Github
 
-## 3.2 - Functional Requirements
+## 3.2 Functional Requirements
 
 | ID:FR-1 | Type: |
 | -----------| --------- |
@@ -468,8 +468,8 @@ Below are some of the tools that will be used throughout the project.
 | **Fit Criterion:** | hinataShoyou |
 | **Priority:** | **Supporting Material:** N/A|
 
-## 3.3 - Quality of Service
-### 3.3.1 - Performance Requirements
+## 3.3 Quality of Service
+### 3.3.1 Performance Requirements
 
 **Speed and Latency**
 | ID:PR-1 | Type: |
@@ -605,7 +605,7 @@ Below are some of the tools that will be used throughout the project.
 | **Fit Criterion:** | hinataShoyou |
 | **Priority:** | |
 
-### 3.3.2 - Security Requirements
+### 3.3.2 Security Requirements
 | ID:SR- | Type: |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
@@ -630,7 +630,7 @@ Below are some of the tools that will be used throughout the project.
 | **Fit Criterion:** | hinataShoyou |
 | **Priority:** | |
 
-### 3.3.3 - Reliability and Availability Requirements
+### 3.3.3 Reliability and Availability Requirements
 | ID:RAR- | Type: |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
@@ -647,7 +647,7 @@ Below are some of the tools that will be used throughout the project.
 | **Fit Criterion:** | hinataShoyou |
 | **Priority:** | |
 
-### 3.3.4 - Operational and Environmental Requirements
+### 3.3.4 Operational and Environmental Requirements
 
 **Release Requirements**
 | ID:OER- | Type: |
@@ -679,7 +679,7 @@ _There is no expected physical environment for this project._
 | **Fit Criterion:** | hinataShoyou |
 | **Priority:** | |
 
-## 3.4 - Compliance
+## 3.4 Compliance
 
 | ID:CO- | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
@@ -745,26 +745,26 @@ _There is no expected physical environment for this project._
 | **Fit Criterion:** | hinataShoyou |
 | **Priority:** | |
 
-## 3.5 - Design and Implementation
-### 3.5.1 - Installation
-No installation in particular is required for using the application since the end goal would be to have a publicly accessible website. The website will be best supported on certain browsers and such as Chrome, Safari, Firefox and Edge. In addition, the site will be best supported on particular versions of the browser. Some particular constraints would be to ensure that users have a decent Wi-Fi connection though the site won’t require an extreme amount as there will be little to no streaming. 
+## 3.5 Design and Implementation
+### 3.5.1 Installation
+No installation, in particular, is required for using the application since the end goal would be to have a publicly accessible website. The website will be best supported on certain browsers and such as Chrome, Safari, Firefox and Edge. In addition, the site will be best supported on particular versions of the browser. Some particular constraints would be to ensure that users have a decent Wi-Fi connection though the site won’t require an extreme amount as there will be little to no streaming. 
 
-### 3.5.2 - Distribution
+### 3.5.2 Distribution
 The distribution will not be an issue for this particular project as the site will be hosted on servers.
 
-### 3.5.3 - Maintainability
-The first maintenance requirements would be to ensure that code is organized with separation of backend and frontend. Some attributes that would be paramount in retaining high maintainability would be to ensure modularity, readability and standardization across the board. 
+### 3.5.3 Maintainability
+The first maintenance requirement would be to ensure that code is organized with separation of backend and frontend. Some attributes that would be paramount in retaining high maintainability would be to ensure modularity, readability and standardization across the board. 
 
-### 3.5.4 - Reusability
+### 3.5.4 Reusability
 One of the best advantages of using React will be the fact that components can be reused quite easily throughout the site. In addition, with web development, there are tons of online resources and examples that can be drawn on as a source of inspiration or as a base foundation for the project. 
 
 ### 3.5.5 - Portability
 Portability will not be an issue in this case since the website will be hosted on a publicly accessible URL. 
 
-### 3.5.6 - Cost
+### 3.5.6 Cost
 The main cost would entail the price of hosting the site. This will be taken care of by the supervisor and excluding that, there will not be any additional costs.
 
-### 3.5.7 - Deadlines
+### 3.5.7 Deadlines
 
 | Tasks | Date | Components |
 | ----- | ---- | ---------- |
@@ -794,7 +794,7 @@ The main cost would entail the price of hosting the site. This will be taken car
 |  |  |  |
 _dates are an estimate and are expected to change throughout the course of the year_
 
-# 4 - Verification
+# 4 Verification
 The operational requirements of the system fall into one of two categories, they are either 1) internal or 2) external. That is to say, the results of the requirements are either largely viewable by the user or invisible to the user. Internal functional requirements can only be verified to have successfully met their “Fit Criterion” by mock testing, whereas external requirements will be largely tested the standard way using unit testing. Other variations of testing will focus less on functionality and more on quality, such as performance. More details on how the unit and mock testing, as well as other forms of testing, will be performed are listed below: 
 - **Unit testing:** We will use Unit testing frameworks like JUnit to test portions of our code. Unit testing will also be used to assure that no new code breaks previous functionality
 - **Mock testing:** Using libraries like Jest we can mock the behaviour of API’s to validate they return the data we expect when called
@@ -807,5 +807,5 @@ The operational requirements of the system fall into one of two categories, they
   * Dynamic testing is useful for finding faults and bugs
   * Checks functional behaviour of the system, also commonly referred to as validation testing
 
-# 5 - Risks
+# 5 Risks
 One major risk would be creating an inappropriate algorithm for dynamically suggesting problems to the user. The algorithm for dynamically suggesting problems will be a new concept for the team and will require us to look into new technology that we are unfamiliar with. In addition, the algorithm for ranking the difficulty of the problem is of utmost importance to be fairly accurate otherwise there is the risk of giving users’ problems that are significantly tougher than the level they are comfortable with.
