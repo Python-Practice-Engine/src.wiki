@@ -1,9 +1,10 @@
 # Design Specification Document
 ## Likely Changes
 There are a ton of changes that could occur in the future for the product. This would range from some rather minor changes to the behaviour and user experience to large changes to target a much wider audience as users. 
+
 | Number | Name | Rationale | SRS Link |
-| ------ | ---- | --------- | -------- | Functional Requirement 19 to 24    ](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) | 
-| 1 | Login System | Make it easier for user data to be stored and for implementing API's in future for scenarios where instructors can get an understanding of the level of a student | 
+| ------ | ---- | --------- | -------- |  
+| 1 | Login System | Make it easier for user data to be stored and for implementing API's in future for scenarios where instructors can get an understanding of the level of a student | Functional Requirement 19 to 24    ](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
 | 2 | Concept Map/graph | Addition of concepts or break down of topics/concepts into more manageable chunks | [functional requirement 15](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
 | 3 | Problem difficulty grading | Creation of algorithm to assess the difficulty of a problem instead of manually doing so which has its faults | [functional requirement 5](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements)
 | 4 | Problem Recommendation | Changing to a topological sort algorithm for our concept map which the recommendation algorithm would call to appropriately select a new question or topic for the user to attempt after seeing which topics and problems they have already viewed | [functional requirement 8](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements)
