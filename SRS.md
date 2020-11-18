@@ -37,7 +37,7 @@ Dr. Jacques Carette
   * [3.2 Functional Requirements](#32-functional-requirements)
   * [3.3 Quality of Service](#33-quality-of-service)
   * [3.4 Compliance](#34-compliance)
-  * [3.5 Design and Implementation)(#35-design-and-implementation)
+  * [3.5 Design and Implementation](#35-design-and-implementation)
 - [4. Verification](#4-verification)
 - [5. Risks](#5-risks)
 ***
