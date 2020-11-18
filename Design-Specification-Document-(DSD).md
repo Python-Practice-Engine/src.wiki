@@ -174,6 +174,7 @@ None
 | getAnswer | *int* | *string* |  |
 | getEasierQuestion | *int*, *string*, *Userstate* | *Question* |  |
 | getHarderQuestion | *int*, *string*, *Userstate* | *Question* |  |
+| getQuestions | *string* | *[int]* |  |
 
 #### Semantics
 #### State Variables
@@ -204,6 +205,9 @@ getEasierQuestion(id, concept, UserState):
 
 getHarderQuestion(id, concept, UserState):
  - output: out := Harder question in concept that the user has not already completed.
+
+getQuestions(concept):
+ - output: out := List of question IDs that pertain to a specific concept.
 
 ## SRS Changes
 
