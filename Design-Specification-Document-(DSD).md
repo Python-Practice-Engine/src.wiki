@@ -322,9 +322,6 @@ render():
 getElementById(*string*: id):
  - output: out := First *Object* with the specified ID.
 
-getAnswer(*int*: id):
- - output: out:= The expected answer of a given question retrieved using that question's specific *id*.
-
 ### IDE Module
 #### Template Module inherits Question Orchastrator, Skulpt, MyCodeMirror, Header, GNavbar, and TestingSubmit Modules
 IDE
@@ -385,25 +382,6 @@ MyCodeMirror():
 
 TestingSubmit():
  - transition: document := Displays a comparison between the written solution and the question's expected answer.
-
-getQuestion(id):
- - output: out := Question object with specific ID.
-
-getHelp(id):
- - output: out := Help relating to question with ID.
-
-getAnswer(id):
- - output: out := Stored output answer to question with ID.
-
-getEasierQuestion(id, concept, UserState):
- - output: out := Easier question in concept that the user has not already completed.
-
-getHarderQuestion(id, concept, UserState):
- - output: out := Harder question in concept that the user has not already completed.
-
-getQuestions(concept):
- - output: out := List of question IDs that pertain to a specific concept.
-
 
 ### User State Module
 
