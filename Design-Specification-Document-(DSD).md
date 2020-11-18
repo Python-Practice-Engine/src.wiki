@@ -34,14 +34,16 @@ While in the prior section, there were numerous changes that are likely to occur
 ### Module Secrets
 | Modules     |    Secrets    |  Traceability |
 |-------------|:-------------:|------:|
-| Header | Provides an interface to login and logout of the site. | [functional requirement 24](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
-| GNavbar | Provides an interface to navigate the project site. | [useability requirements: learnability & accessability](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) |
-| IDE         | Provides a bridge connection between the Python code relevant modules and the front-end/UI modules.  | [In-Browser IDE](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) & [functional requirement 9](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
-| Skulpt      | Compiles Python code into Javascript while also providing a suitable runtime environment for the code execution. | [Dependency](https://github.com/Python-Practice-Engine/src/wiki/SRS#25-assumptions-and-dependencies) & [functional requirements 10 & 15](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
-| MyCodeMirror | Provides UI standard elements for the code editor portion of the IDE, elements such as a number line, Python syntax highlighting, etc. |    [Interface](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) |
-| Question Orchestrator | Provides an interface to get information from the question database. | [functional requirement 17](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
-| TestingSubmit | Provides a method by which the user can compare their solution to an expected answer for the question by submitting their code. |    [functional requirements 11 & 12](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
-| User State | Tracks the state of the user between services. Contains current question data, understood concepts, and completed questions. | N/A |
+| [Header](#header-module) | Provides an interface to login and logout of the site. | [functional requirement 24](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
+| [GNavbar](#gnavbar-module) | Provides an interface to navigate the project site. | [useability requirements: learnability & accessability](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) |
+| [IDE](#ide-module)       | Provides a bridge connection between the Python code relevant modules and the front-end/UI modules.  | [In-Browser IDE](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) & [functional requirement 9](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
+| [Skulpt](#skulpt-module)      | Compiles Python code into Javascript while also providing a suitable runtime environment for the code execution. | [Dependency](https://github.com/Python-Practice-Engine/src/wiki/SRS#25-assumptions-and-dependencies) & [functional requirements 10 & 15](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
+| [MyCodeMirror](#mycodemirror-module) | Provides UI standard elements for the code editor portion of the IDE, elements such as a number line, Python syntax highlighting, etc. |    [Interface](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) |
+| [Question Orchestrator](#question-orchestrator-module) | Provides an interface to get information from the question database. | [functional requirement 17](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
+| [TestingSubmit](#TestingSubmit-Module) | Provides a method by which the user can compare their solution to an expected answer for the question by submitting their code. |    [functional requirements 11 & 12](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
+| [User State](#user-state-module) | Tracks the state of the user between services. Contains current question data, understood concepts, and completed questions. | N/A |
+| [Problem Recommendation](#problem-recommendation-module) | Provides a method by which the system will recommend an appropriate problem for the user | [functional requirements 8](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
+| [User Skill Evaluation](#user-skill-evaluation-module) | Evaluates the user skill level based on their past work | [functional requirements 7](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
 
 
 ### Modules Interface Specification (MIS)
@@ -282,7 +284,7 @@ getQuestions(concept):
  - output: out := List of question IDs that pertain to a specific concept.
 
 ### TestingSubmit Module
-#### Template Module inherits Question Orchastrator Module
+#### Template Module inherits Question Orchestrator Module
 TestingSubmit
 
 #### Uses
@@ -326,7 +328,7 @@ getElementById(*string*: id):
 #### Template Module inherits Question Orchastrator, Skulpt, MyCodeMirror, Header, GNavbar, and TestingSubmit Modules
 IDE
 #### Uses
-Question Orchastrator Module
+Question Orchestrator Module
 
 Header Module
 
@@ -475,11 +477,7 @@ None
 | ProblemRecommendation |  | Problem |  |
 #### Semantics
 #### State Variables
-
-question: *Question*
-db: *string*
-concept: *string*
-difficulty: *string*
+None
 
 #### State Invariant
 None
@@ -489,15 +487,8 @@ User has done at least one problem on the site so the algorithm has some data to
 
 #### Access Routine Semantics
 
-connect(db):
-- transition: db := connects to Questions DB
-
-recommend():
+recommend(UserState):
  - transition: concept, difficulty := retrieves a concept and difficulty level after evaluating using UserState and proficiencyMap
-
-
-getQuestions(concept, difficulty):
- - output: question := Retrieve a question that pertains to both the concept and difficulty level
 
 ### User Skill Evaluation Module
 
@@ -521,7 +512,7 @@ ProficiencyMap = {key: _string_, value: _int_}
 #### Semantics
 #### State Variables
 ProficiencyMap = {key: _string_, value: _int_}
-UserState //should that be included?
+
 #### State Invariant
 None
 
