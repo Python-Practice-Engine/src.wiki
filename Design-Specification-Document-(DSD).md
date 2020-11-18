@@ -41,7 +41,7 @@ While in the prior section, there were numerous changes that are likely to occur
 | MyCodeMirror | Provides UI standard elements for the code editor portion of the IDE, elements such as a number line, Python syntax highlighting, etc. |    [Interface](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) |
 | Question Orchestrator | Provides an interface to get information from the question database. | [functional requirement 17](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
 | TestingSubmit | Provides a method by which the user can compare their solution to an expected answer for the question by submitting their code. |    [functional requirements 11 & 12](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
-| User State | Tracks the state of the user between services. Contains current question data, understood concepts, and completed questions. |  |
+| User State | Tracks the state of the user between services. Contains current question data, understood concepts, and completed questions. | N/A |
 
 
 ### Modules Interface Specification (MIS)
