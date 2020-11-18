@@ -38,6 +38,7 @@ While in the prior section, there were numerous changes that are likely to occur
 | Skulpt      | Compiles Python code into Javascript while also providing a suitable runtime environment for the code execution. | [Dependency](https://github.com/Python-Practice-Engine/src/wiki/SRS#25-assumptions-and-dependencies) |
 | MyCodeMirror | Provides UI standard elements for the code editor portion of the IDE, elements such as a number line, Python syntax highlighting, etc. |    [Interface](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) |
 | Question Orchestrator | Provides an interface to get information from question database. |  |
+| TestingSubmit | Provides a method by which the user can compare their solution to an expected answer for the question. |    [Testing](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) |
 | User State | Tracks the state of the user between services. Contains current question data, understood concepts, and completed questions. |  |
 
 
@@ -210,6 +211,47 @@ getHarderQuestion(id, concept, UserState):
 
 getQuestions(concept):
  - output: out := List of question IDs that pertain to a specific concept.
+
+### TestingSubmit Module
+#### Template Module inherits Question Orchastrator Module
+TestingSubmit
+
+#### Uses
+Question Orchestrator Module
+
+#### Syntax
+#### Exported Constants
+None
+
+#### Exported Types
+None
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| TestingSubmit|  | TestingSubmit|  |
+#### Semantics
+#### State Variables
+document: *DOM Object*
+
+codeOutput: *string*
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+new TestingSubmit():
+ - output: out := self
+ - transitions: document := Comparison between expected answer and witten solution.
+
+getElementById(*string*: id):
+ - output: out := First *Object* with the specified ID.
+
+getAnswer(*int*: id):
+ - output: out:= The expected answer of a given question retrieved using that question's specific *id*.
 
 ### User State Module
 
