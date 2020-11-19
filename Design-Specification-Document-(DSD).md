@@ -25,6 +25,26 @@ While in the prior section, there were numerous changes that are likely to occur
 
 
 ## Concepts
+### Design-Time
+
+| Concept |Explanation| SRS Section|
+|:-----:|:----------------|:------:|
+|Database Schema| We will be using a relational database to store data about: user accounts (passwords, usernames, and emails), questions, tutorials, and any other writing on the site. This concept is design-time since the database schemas will be designed and ready for use prior to actually running the application. | [3.1.3](https://github.com/Python-Practice-Engine/src/wiki/SRS#313---software-interfaces)
+|Walkthrough| Walkthroughs will be a key design part of our problem-solving interface which will walk users through how to solve particular problems if they are stuck. This is a design-time concept since the walkthroughs for each kind of problem will be manually planned out before hand and stored in the database.| [2.2](https://github.com/Python-Practice-Engine/src/wiki/SRS#22-product-functions)
+|Problem Difficulty| The application will serve problems of different difficulty based on the user's skill level. It is a design-time concept since problems of varying difficulties will be chosen manually and entered into the database. | [2.2](https://github.com/Python-Practice-Engine/src/wiki/SRS#22-product-functions), [3.2 FR-5](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements)
+|Browser Compatibilty| The application will work with most web browsers. This is a design-time concept since it is something which React will handle for us and not something which will explicitly coded| [2.3](https://github.com/Python-Practice-Engine/src/wiki/SRS#23-product-constraints), [3.1.1](https://github.com/Python-Practice-Engine/src/wiki/SRS#311-user-interfaces)
+|React Based| Our user interface will be built using React, a frontend JavaScript library that will make our application declarative, and component based, two important design-time concepts. These are design-time concepts because they are qualities of the application itself and not something determined at run-time. |[3.1.1](https://github.com/Python-Practice-Engine/src/wiki/SRS#311-user-interfaces)
+|Learnability, Accessibility, Subjective Satisfaction, Functionality| Learnability: The application will be built with intuitive, minimal features, a familiar-looking IDE, and easy to follow workflow for improved learnability. <br /> Accessibility: Things like alternate text, a responsive UI, high-contrast colours, and easy to follow messages will be used to improve accessibility <br /> Subjective Satisfaction: Using React and other react frameworks like ReactStrap and Material-UI will give the application a polished and professional look <br /> Functionality: The application will be built to primarily compile python code, run it against test cases, present questions of appropriate difficulty to users, and keep track of a user's learning using a concept graph. <br /> These 4 usability concepts are design-time concepts as they are informal requirements which we will aim to acheive in the application. They aren't something which can be tested at runtime, they will be built in|[3.1.1](https://github.com/Python-Practice-Engine/src/wiki/SRS#311-user-interfaces)
+|API| The prilimary APIs we'll be using are a User data API, Content API, Tutorial API and Question API. These APIs are design-time concepts as they will be designed prior to the application being run.|[3.1.3](https://github.com/Python-Practice-Engine/src/wiki/SRS#313---software-interfaces)
+
+### Run-Time
+
+| Concept |Explanation| SRS Section|
+|:-----:|:----------------|:------:|
+|Problem Recommendation| The problem recommendation part of our problem recommendation algorithm is a run-time concept as it will be run every time a user completes a questions. It will take in information about how the problem was solved (test cases passed, attempts taken, etc,) as well as past information from the user and suggest an appropriate next problem.| N/A
+|User Skill Grading| Similar to problem recommendation, this is also something that will be determined once the user starts using the application and progresses through various questions. After every questions this will adjust based off of how the user answers the given question. It cannot be determined prior to that and hence is a run-time concept and not a design-time concept|[FR 5-8](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements)
+|IDE|The python IDE is also a run-time concept as it will take in the users input information as they time it which can only happen once the user is using the application| [3.1.1 In-Browser/IDE Diagram](https://github.com/Python-Practice-Engine/src/wiki/SRS#311-user-interfaces), [3.2 FR-2, 9-11](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements)
+
 
 ## Modules
 ### Module Secrets
