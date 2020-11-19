@@ -193,7 +193,7 @@ GSignUp():
 - out := navbar sign in box code.
   
 checkIfUser(username, password)
-- out := Checks if a user with this username and password already exists in the users database table
+- out := Checks if a user with this username and password already exists in the user's database table
 
 addNewUser(username, password)
 - out := Sends data to the server to add a new user with the following username and password
@@ -408,10 +408,10 @@ None
 #### Access Routine Semantics
 new MyCodeMirror():
  - output: out := self
- - transitions: document := Replaces the a predesigniated *HTMLElement* with a code editor instance of CodeMirror. 
+ - transitions: document := Replaces the a predesignated *HTMLElement* with a code editor instance of CodeMirror. 
 
 componentDidMount():
- - tranisition: document := Inserts third-party plugin *CodeMirror* for the creation of a Python interpreter.
+ - transition: document := Inserts third-party plugin *CodeMirror* for the creation of a Python interpreter.
 
 componentDidMount():
  - transition: document := Unloads third-party plugin *CodeMirror*, used for cleanup of the method.
@@ -420,7 +420,7 @@ getElementById(*string*: id):
  - output: out := First *Object* with the specified ID.
 
 CodeMirror(*HTMLElement*: textArea, *optional config:* configObj):
- - output: out := CodeMirror code editior instance.
+ - output: out := CodeMirror code editor instance.
 
 ### Question Orchestrator Module
 
@@ -527,7 +527,7 @@ None
 #### Access Routine Semantics
 new TestingSubmit():
  - output: out := self
- - transitions: document := Comparison between expected answer and witten solution.
+ - transitions: document := Comparison between expected answer and written solution.
 
 render():
  - output: out := Front-end HTML constituting the passing or failing of a solution based upon the comparison to an expected answer.
@@ -750,4 +750,16 @@ https://github.com/Python-Practice-Engine/src/wiki/SRS/_compare/35f504d7d96cf90c
 
 ## Dependencies 
 ![DepenencyDiagram](https://user-images.githubusercontent.com/37413894/99602926-57542200-29d0-11eb-8e3b-b3847b8559d1.png)
+
 ## Significant Design 
+
+**User Skill Evaluation Algorithm** would be evaluated on the below criterias
+- Speed 
+- Memory
+- Number of attempts
+- Time taken
+- Hints used
+- Manner of solution (ask for switch case and solution is given in if else conditional instead)
+
+**Concept Map: Directed Acylic Graph**
+[Toplogical sorting](#https://en.wikipedia.org/wiki/Topological_sorting) would be used to identify next concepts that the users should learn
