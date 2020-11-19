@@ -189,6 +189,7 @@ The landing page will be the first page a user sees when they navigate to the si
 The landing page will be the very first page users see when they visit the site, so it’s important that it contains a blurb about what the site is and why users should sign up for it. It should also draw users to the signup button so that they start using the site.
 
 **Diagram**:
+![LandingPage](https://user-images.githubusercontent.com/8367234/99606481-d8fb7e00-29d7-11eb-9865-7d1a12330ec8.png)
 
 <ins>Login Page</ins>:
 
@@ -197,6 +198,7 @@ The login page is what a user will see when they click the login button. It will
  
 
 **Diagram**:
+![Login Page](https://user-images.githubusercontent.com/8367234/99606484-d9941480-29d7-11eb-93df-d209348025ee.png)
 
 <ins>Registration Page</ins>:
 
@@ -204,6 +206,7 @@ The login page is what a user will see when they click the login button. It will
 This is the page users are directed to when you click sign-up and it will allow users to create an account. There is also a signup button on the login page, so users can make an account if they don’t have one yet. Furthermore, there is a forgot password button that can be used in the scenario to reset the password for a particular existing user.
 
 **Diagram**:
+![RegistrationPage](https://user-images.githubusercontent.com/8367234/99606490-da2cab00-29d7-11eb-9a9e-462025bfd477.png)
 
 <ins>Account Landing Page</ins>:
 
@@ -214,6 +217,7 @@ This is the page users will see when they log into their account. It will be per
 This is a landing page that provides users with quick shortcuts to questions they need to do next, tutorials, and other resources.
 
 **Diagram**:
+![AccountLandingPage](https://user-images.githubusercontent.com/8367234/99606478-d862e780-29d7-11eb-9044-9a10f2ec93f7.png)
 
 <ins>Questions homepage</ins>:
 
@@ -221,6 +225,7 @@ This is a landing page that provides users with quick shortcuts to questions the
 This will be a page that has a link to all the questions available on the site. The questions will be categorized by the topic they cover and go in order from easiest to hardest.
 
 **Diagram**:
+![QuestionsHomepage](https://user-images.githubusercontent.com/8367234/99606489-da2cab00-29d7-11eb-8741-5fef6740f202.png)
 
 <ins>In-Browser/IDE</ins>:
 
@@ -228,7 +233,7 @@ This will be a page that has a link to all the questions available on the site. 
 This is the in-browser Python IDE. It compiles Python code that is written in the text-editor portion. We will be using the plugin-in Skulpt to implement this in-browser IDE. This page will also run the test cases to see if the question passes. On the left of the text editor, there will be a box that shows the question and to the right, there will be a tutorial on the topic to help users. 
 
 **Diagram**:
-
+![ProblemPage](https://user-images.githubusercontent.com/8367234/99606487-d9941480-29d7-11eb-8995-0f5a7c539b19.png)
 
 **React Components**:
 
@@ -240,6 +245,7 @@ _Question_:
 The question component will be used whenever a question is clicked, it still displayed the question title and description. 
 
 **Image:
+![Question](https://user-images.githubusercontent.com/8367234/99606488-d9941480-29d7-11eb-8455-719202f7b622.png)
 
 _Navbar_:
 
@@ -247,7 +253,7 @@ _Navbar_:
 The navbar component will be used across the site. It makes sense to make it a component since it will make it more reusable. We will be using the pre-made navbar from React.JS. 
 
 **Image:
-
+![Navbar](https://user-images.githubusercontent.com/8367234/99606485-d9941480-29d7-11eb-9d76-74c336db60e4.png)
 
 Source: https://reactstrap.github.io/components/navbar/
 
@@ -257,6 +263,7 @@ _In-Browser IDE_:
 We will be using Skulpt which is an in-browser Python interpreter. Creating a new Python interpreter for the browser from scratch is a project within itself, so it makes the most sense to utilize tools that have already been made. 
 
 **Image:
+![IDE](https://user-images.githubusercontent.com/8367234/99606480-d8fb7e00-29d7-11eb-8f9d-920207ea9255.png)
 
 Source: https://skulpt.org/
 
@@ -266,7 +273,7 @@ _Lists_:
 There will be lots of list-like components throughout the site, so it is important to pick a list component to be used throughout. Using the same React components throughout is very important to maintaining a persistent design.
 
 **Image:
-
+![Lists](https://user-images.githubusercontent.com/8367234/99606482-d8fb7e00-29d7-11eb-85c7-406d2ae16426.png)
 
 ### 3.1.2 - Hardware Interfaces
 Since this is a web-based application it is portable and not hardware dependent. 
