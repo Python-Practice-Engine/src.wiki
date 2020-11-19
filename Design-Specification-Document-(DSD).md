@@ -194,7 +194,7 @@ checkIfUser(username, password)
 - out := Checks if a user with this username and password already exists in the users database table
 
 addNewUser(username, password)
-- out := Sends a data to the server to add a new user with the following username and password
+- out := Sends data to the server to add a new user with the following username and password
 
 ### Question Module
 #### Template Module 
@@ -685,7 +685,7 @@ None
 None
 
 #### Assumptions
-User has done at least one problem on the site so the algorithm has some data to be based on
+The user has done at least one problem on the site so the algorithm has some data to be based on
 
 #### Access Routine Semantics
 
@@ -728,7 +728,7 @@ evaluateProficiency():
 
 ## SRS Changes
 
-- Introduction of UserState to track progress of the user between stateless services.
+- Introduction of UserState to track the progress of the user between stateless services.
 
 ## Dependencies 
 ![DepenencyDiagram](https://user-images.githubusercontent.com/37413894/99602926-57542200-29d0-11eb-8e3b-b3847b8559d1.png)
