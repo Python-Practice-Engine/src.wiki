@@ -107,7 +107,7 @@ None
 | GNavbar |  | GNavbar |  |
 #### Semantics
 #### State Variables
-- useState from React.JS
+useState from React.JS
 
 #### State Invariant
 None
@@ -141,7 +141,7 @@ None
 | isUser | username, password | boolean|  |
 #### Semantics
 #### State Variables
-- useState from React.JS
+useState from React.JS
 
 #### State Invariant
 None
@@ -180,7 +180,7 @@ None
 | addNewUser | username, password | newUser |  |
 #### Semantics
 #### State Variables
-- useState from React.JS
+useState from React.JS
 
 #### State Invariant
 None
@@ -222,7 +222,7 @@ None
 | getQuestionTestCases | questionID | question.testCases |  |
 #### Semantics
 #### State Variables
-- questionID
+questionID: *int*
 
 #### State Invariant
 None
@@ -233,8 +233,10 @@ None
 #### Access Routine Semantics
 Question():
  - output: out := question React code.
+
 getQuestion(questionID)
     - Out := question.text
+
 getQuestionTestCases(questionID)
     - Out := question.testCases
 
@@ -272,6 +274,7 @@ None
 #### Access Routine Semantics
 GList():
  - output: out := list React code.
+
 populateList(titles): 
 - Out := A list the titles populated 
 
@@ -298,7 +301,7 @@ None
 | getTestCases | questionID  | question.testCases|  |
 #### Semantics
 #### State Variables
-questionID
+questionID: *int*
 
 #### State Invariant
 None
@@ -312,6 +315,7 @@ TestCases():
 
 getTestCases(id)
 - Out := Test cases for the question.
+
 ### Skulpt Module
 
 #### Template Module 
@@ -721,7 +725,7 @@ ProficiencyMap = {key: _string_, value: _int_}
 | EvaluateSkillLevel | UserState | ProficiencyMap |  |
 #### Semantics
 #### State Variables
-ProficiencyMap = {key: _string_, value: _int_}
+ProficiencyMap: {key: _string_, value: _int_}
 
 #### State Invariant
 None
