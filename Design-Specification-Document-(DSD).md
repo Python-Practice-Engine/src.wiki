@@ -50,7 +50,9 @@ While in the prior section, there were numerous changes that are likely to occur
 #### Template Module 
 Header
 #### Uses
-None
+React
+
+ReactStrap
 
 #### Syntax
 #### Exported Constants
@@ -119,7 +121,9 @@ new GNavbar():
 Skulpt
 
 #### Uses
-None
+React
+
+ReactStrap
 
 #### Syntax
 #### Exported Constants
@@ -288,6 +292,10 @@ TestingSubmit
 #### Uses
 Question Orchestrator Module
 
+React
+
+ReactStrap
+
 #### Syntax
 #### Exported Constants
 None
@@ -326,7 +334,11 @@ getElementById(*string*: id):
 #### Template Module inherits Question Orchastrator, Skulpt, MyCodeMirror, Header, GNavbar, and TestingSubmit Modules
 IDE
 #### Uses
-Question Orchastrator Module
+React
+
+ReactStrap
+
+Question Orchestrator Module
 
 Header Module
 
