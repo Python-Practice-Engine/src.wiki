@@ -57,7 +57,9 @@ While in the prior section, there were numerous changes that are likely to occur
 #### Template Module 
 Header
 #### Uses
-None
+React
+
+ReactStrap
 
 #### Syntax
 #### Exported Constants
@@ -92,8 +94,9 @@ render():
 #### Template Module 
 GNavbar
 #### Uses
--React
--ReactStrap
+React
+
+ReactStrap
 
 #### Syntax
 #### Exported Constants
@@ -124,8 +127,9 @@ GNavbar():
 #### Template Module 
 GSignIn
 #### Uses
--React
--ReactStrap
+React
+
+ReactStrap
 
 #### Syntax
 #### Exported Constants
@@ -160,8 +164,9 @@ isUser(username, password)
 #### Template Module 
 GSignUp
 #### Uses
--React
--ReactStrap
+React
+
+ReactStrap
 
 #### Syntax
 #### Exported Constants
@@ -200,8 +205,9 @@ addNewUser(username, password)
 #### Template Module 
 Question
 #### Uses
-- React
-- ReactStrap
+React
+
+ReactStrap
 
 
 #### Syntax
@@ -239,8 +245,9 @@ getQuestionTestCases(questionID)
 #### Template Module 
 GList
 #### Uses
-- React
-- ReactStrap
+React
+
+ReactStrap
 
 
 #### Syntax
@@ -275,8 +282,9 @@ populateList(titles):
 #### Template Module 
 TestCases
 #### Uses
-- React
-- ReactStrap
+React
+
+ReactStrap
 
 
 #### Syntax
@@ -313,8 +321,9 @@ getTestCases(id)
 Skulpt
 
 #### Uses
-- React
-- ReactStrap
+React
+
+ReactStrap
 
 #### Syntax
 #### Exported Constants
@@ -485,7 +494,9 @@ TestingSubmit
 
 #### Uses
 Question Orchestrator Module
+
 React
+
 ReactStrap
 
 #### Syntax
