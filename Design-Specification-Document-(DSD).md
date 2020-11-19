@@ -34,7 +34,7 @@ While in the prior section, there were numerous changes that are likely to occur
 ### Module Secrets
 | Modules     |    Secrets    |  Traceability |
 |-------------|:-------------:|------:|
-| [Header](#header-module) | Provides an interface to signout of the site. | [functional requirement 24](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
+| [Header](#header-module) | Provides an interface to user information including an interface to signout of the site. | [functional requirement 24](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
 | [GNavbar](#gnavbar-module) | Provides an interface to navigate the project site. | [useability requirements: learnability & accessability](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) | 
 | [Sign in](#sign-in-module)| Provides users an interface to log into the site | [functional requirement 20](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements)| 
 | [Sign up](#sign-up-module)| Provides users an interface to sign up for an account to the site| [functional requirement 19](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements)| 
