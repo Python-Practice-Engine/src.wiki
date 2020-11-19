@@ -472,6 +472,7 @@ None
 | getEasierQuestion | *int*, *string*, *Userstate* | *Question* |  |
 | getHarderQuestion | *int*, *string*, *Userstate* | *Question* |  |
 | getQuestions | *string* | *[int]* |  |
+| getQuestions | *string*,*string* | *[int]* | |
 
 #### Semantics
 #### State Variables
@@ -761,6 +762,11 @@ evaluateProficiency():
 ## SRS Changes
 
 - Introduction of UserState to track the progress of the user between stateless services.
+- Changes to SRS document can be seen below
+- No design changes were necessary as design was approved by supervisor prior to SRS submission and supervisor was impressed with design in prototype
+- Functional requirements did not need any editing since they had also been approved by supervisor before
+
+https://github.com/Python-Practice-Engine/src/wiki/SRS/_compare/35f504d7d96cf90c4a3f16e474f959cf27529a05
 
 ## Dependencies 
 ![DepenencyDiagram](https://user-images.githubusercontent.com/37413894/99602926-57542200-29d0-11eb-8e3b-b3847b8559d1.png)
