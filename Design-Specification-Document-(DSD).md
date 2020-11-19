@@ -34,7 +34,7 @@ While in the prior section, there were numerous changes that are likely to occur
 ### Module Secrets
 | Modules     |    Secrets    |  Traceability |
 |-------------|:-------------:|------:|
-| [Header](#header-module) | Provides an interface to login and logout of the site. | [functional requirement 24](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
+| [Header](#header-module) | Provides an interface to signout of the site. | [functional requirement 24](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
 | [GNavbar](#gnavbar-module) | Provides an interface to navigate the project site. | [useability requirements: learnability & accessability](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) | 
 | [Sign in](#sign-in-module)| Provides users an interface to log into the site | [functional requirement 20](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements)| 
 | [Sign up](#sign-up-module)| Provides users an interface to sign up for an account to the site| [functional requirement 19](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements)| 
@@ -313,7 +313,8 @@ getTestCases(id)
 Skulpt
 
 #### Uses
-None
+- React
+- ReactStrap
 
 #### Syntax
 #### Exported Constants
@@ -475,12 +476,17 @@ getHarderQuestion(id, concept, UserState):
 getQuestions(concept):
  - output: out := List of question IDs that pertain to a specific concept.
 
+getQuestions(concept, difficulty):
+ - output question := Retrieve a question that pertains to both the concept and difficulty level.
+
 ### TestingSubmit Module
 #### Template Module inherits Question Orchestrator Module
 TestingSubmit
 
 #### Uses
 Question Orchestrator Module
+React
+ReactStrap
 
 #### Syntax
 #### Exported Constants
@@ -520,6 +526,10 @@ getElementById(*string*: id):
 #### Template Module inherits Question Orchastrator, Skulpt, MyCodeMirror, Header, GNavbar, and TestingSubmit Modules
 IDE
 #### Uses
+React
+
+ReactStrap 
+
 Question Orchestrator Module
 
 Header Module
@@ -721,5 +731,5 @@ evaluateProficiency():
 - Introduction of UserState to track progress of the user between stateless services.
 
 ## Dependencies 
-
+![DepenencyDiagram](https://user-images.githubusercontent.com/37413894/99602926-57542200-29d0-11eb-8e3b-b3847b8559d1.png)
 ## Significant Design 
