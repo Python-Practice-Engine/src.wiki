@@ -285,6 +285,9 @@ getHarderQuestion(id, concept, UserState):
 getQuestions(concept):
  - output: out := List of question IDs that pertain to a specific concept.
 
+getQuestions(concept, difficulty):
+ - output question := Retrieve a question that pertains to both the concept and difficulty level.
+
 ### TestingSubmit Module
 #### Template Module inherits Question Orchastrator Module
 TestingSubmit
