@@ -102,7 +102,7 @@ The application is a new, self-contained product that tackles the task of educat
 
 ## 2.2 Product Functions
 
-The major function would be to dynamically recommend a problem to the user based on their prior experience regarding the problems they solved. However, users should also be able to just choose a problem from the problem set as well. In addition, when users are solving a problem they have multiple options in addition to solving the problem which would be to get help in terms of a walkthrough of the solution, a summary of the concepts the problem covers and being able to change the difficulty of the problem to an easier or more difficult problem on the same set of topics.
+The major function would be to dynamically recommend a problem to the user based on their prior experience regarding the problems they solved. However, users should also be able to just choose a problem from the problem set as well. In addition, when users are solving a problem they have multiple options in addition to solving the problem which would be to get help in terms of a walkthrough of the solution, a summary of the concepts the problem covers and being able to change the difficulty of the problem to an easier or more difficult problem on the same set of topics. The main feature of the application that makes it different from the countless other resources for Python learning is the recommendation of a problem. This in addition with the help that will be provided for each problem makes the application of the knowledge more difficult but ensures the users have a good grasp on the topic.
 
 ## 2.3 Product Constraints
 
@@ -114,7 +114,7 @@ The major user class that would use this product would-be students. Students wou
 
 ## 2.5 Assumptions and Dependencies
 
-The project has numerous assumptions and dependencies. Some of the assumptions would be that the price of hosting the site can fit the budget and that the lack of containerization could result in operating system issues when sharing the code as the entire team isn’t on the same operating system. Some dependencies would be using a pre-built Python IDE such as Skulpt that Dr.Browne brought to our attention as building a Python IDE would be a project by itself and would then result in the features of the product being severely reduced. Another assumption that could come back to cost us is our lack of planning out the estimates for how long certain tasks take as well as how busy the team will be at certain points which can negatively impact the amount of work they are able to put into the project. Another assumption is that when we are able to implement some CI/CD tools to ensure that the changes we make will not break the website. Breaking of the master branch for the site can be rather costly and has to be something that is caught early on in our process. 
+The project has numerous assumptions and dependencies. Some of the assumptions would be that the price of hosting the site can fit the budget which has since been resolved as the team has been able to use AWS free tier and will continue to do so for the course of the year. The lack of containerization could have resulted in operating system issues when sharing the code as the entire team isn’t on the same operating system however that has since been resolved since the product is now being bundled in a container prior to deploying on AWS. Some dependencies would be using a pre-built Python IDE such as Skulpt that Dr.Browne brought to our attention as building a Python IDE would be a project by itself and would then result in the features of the product being severely reduced. After some research, the team has decided to move forward with using Skulpt as our in-built Python IDE for the application. Another assumption that could come back to cost us is our lack of planning out the estimates for how long certain tasks take as well as how busy the team will be at certain points which can negatively impact the amount of work they are able to put into the project. Another assumption is that when we are able to implement some CI/CD tools to ensure that the changes we make will not break the website. Breaking of the master branch for the site can be rather costly and has to be something that is caught early on in our process. Due to the importance the team placed on CI/CD being setup, it has been setup with CircleCI after much research and discussion to ensure that errors are caught as early as possible.
 
 ## 2.6 Apportioning of Requirements
 
@@ -155,14 +155,17 @@ _Outlined below are some usability requirements alongside their informal definit
   * There will be fun and encouraging messages whenever a user moves on to the next question, so the site is fun to use and feels like a game.
 * **Functionality**: What the application can do
   * Compile Python code and run test cases
-  * Have a list of Python questions users can do
+  * Have a list of Python questions users can do in which the help is tailor made for the problem 
+  * Recommend an appropriate problem for user
   * Have a concept graph to represent which questions need to be completed before the user can move onto the next concept
 
 **Convenience requirements**: 
 
 * User accounts
 * Showing a user’s progress, (i.e. where they are in the concept graph)
-* Having an admin view where Dr. Browne can upload new questions through a UI rather than having to manually add new questions to the database
+* Having an admin view where Dr. Browne can 
+  - Upload new questions through a UI rather than having to manually add new questions to the database
+  - Add new concepts through UI
 
 **React**:
 
@@ -244,7 +247,6 @@ _Question_:
 **Description**:
 The question component will be used whenever a question is clicked, it still displayed the question title and description. 
 
-**Image:
 ![Question](https://user-images.githubusercontent.com/8367234/99606488-d9941480-29d7-11eb-8455-719202f7b622.png)
 
 _Navbar_:
@@ -252,7 +254,6 @@ _Navbar_:
 **Description**:
 The navbar component will be used across the site. It makes sense to make it a component since it will make it more reusable. We will be using the pre-made navbar from React.JS. 
 
-**Image:
 ![Navbar](https://user-images.githubusercontent.com/8367234/99606485-d9941480-29d7-11eb-9d76-74c336db60e4.png)
 
 Source: https://reactstrap.github.io/components/navbar/
@@ -262,7 +263,7 @@ _In-Browser IDE_:
 **Description**:
 We will be using Skulpt which is an in-browser Python interpreter. Creating a new Python interpreter for the browser from scratch is a project within itself, so it makes the most sense to utilize tools that have already been made. 
 
-**Image:
+
 ![IDE](https://user-images.githubusercontent.com/8367234/99606480-d8fb7e00-29d7-11eb-8f9d-920207ea9255.png)
 
 Source: https://skulpt.org/
@@ -272,7 +273,6 @@ _Lists_:
 **Description**:
 There will be lots of list-like components throughout the site, so it is important to pick a list component to be used throughout. Using the same React components throughout is very important to maintaining a persistent design.
 
-**Image:
 ![Lists](https://user-images.githubusercontent.com/8367234/99606482-d8fb7e00-29d7-11eb-85c7-406d2ae16426.png)
 
 ### 3.1.2 - Hardware Interfaces
@@ -285,12 +285,18 @@ We will be using a relational database to store data about: user accounts (passw
 
 **Python:**
 The in-browser IDE will only support Python since users will be students learning Python. Only versions of Python3 will be supported because Python2 has officially reached end-of-life. 
+
 **API's:**
 _In order to keep our application more organized, each API will do one thing and fetch one set of data. These four API’s are a preliminary outline of the potential API’s needed._
-- User data API: An API that fetches data from the Users table, including verifying a user has an account and adding new users when they register. 
-- Content API: An API that fetches all the content for the landing page and any other blurbs. 
-- Tutorial API: An API that fetches all the data for the tutorials on the site. 
-- Question API: An API that fetches all the data for the questions, including the question description, the question’s test cases, and any other information pertaining to the question. 
+* User data API: An API that fetches data from the Users table, including verifying a user has an account and adding new users when they register. 
+* Content API: An API that fetches all the content for the landing page and any other blurbs. 
+* Tutorial API: An API that fetches all the data for the tutorials on the site. 
+* Question API: An API that fetches all the data for the questions, including the question description, the question’s test cases, and any other information pertaining to the question. 
+  - Would entail some specific question api to the questions database such as 
+    - retrieving an easier question for same concept 
+    - Retrieving a tougher question for same concept
+    - Filter questions based on concepts
+    - Filter questions based on concepts and difficulty
 
 **Tools:**
 Below are some of the tools that will be used throughout the project.
@@ -588,16 +594,32 @@ Below are some of the tools that will be used throughout the project.
 | **Fit Criterion:** | Save/upload user progress to the data store after a problem is completed successfully. |
 | **Priority:** | High |
 
-**Capacity:**
-| ID:PR-12| Type: Non-functional Requirements (Capacity)|
+| ID:PR-12 | Type: Non-functional Requirements (Robustness or Fault Tolerance)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | The system should serve exactly one sample problem to a given user at a single time. |
-| **Rationale:** | Effective learning comes in simple incremental goals. Limiting the problems to one at a time realizes these incremental goals. |
-| **Fit Criterion:** | Use in-app logic to track the state and if a problem is currently displayed or not. |
-| **Priority:** | Very high |
+| **Description:** | In the result of a crash, users completed problems and progress is not lost. |
+| **Rationale:** | If previously completed you have learned the concept and that real learning progress is not lost if the app crashes. |
+| **Fit Criterion:** | Save/upload user progress to the data store after a problem is completed successfully. |
+| **Priority:** | High |
 
-| ID:PR-13 | Type: Non-functional Requirements (Capacity)|
+| ID:PR-13 | Type: Non-functional Requirements (Robustness or Fault Tolerance)|
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Afzal Chishti |
+| **Description:** | Services should be stateless |
+| **Rationale:** | Enables resiliency, and ability for any service instance to execute any task |
+| **Fit Criterion:** | All information for another service call should be included in payload |
+| **Priority:** | High |
+
+**Capacity:**
+| ID:PR-14| Type: Non-functional Requirements (Capacity)|
+| -----------| --------- |
+| **Related PUC: N/A** | Originator: Afzal Chishti |
+| **Description:** | IDE syntax highlighting |
+| **Rationale:** | Ensures that user is aware if their code has any syntactical errors |
+| **Fit Criterion:** | Highlighting for valid conditionals, variables, loops should all be different |
+| **Priority:** | High |
+
+| ID:PR-15 | Type: Non-functional Requirements (Capacity)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
 | **Description:** | The system should allow exactly one user to be signed in at a given time on a given device. |
@@ -606,7 +628,7 @@ Below are some of the tools that will be used throughout the project.
 | **Priority:** | Very high |
 
 **Scalability and Extensibility:**
-| ID:PR-14 | Type: Non-functional Requirements (Scalability and Extensibility)|
+| ID:PR-16 | Type: Non-functional Requirements (Scalability and Extensibility)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
 | **Description:** | Increasing the cloud resources behind the app should not lower the performance of the app. |
@@ -614,7 +636,7 @@ Below are some of the tools that will be used throughout the project.
 | **Fit Criterion:** | Compare response times pre and post resource upgrade. |
 | **Priority:** | Very high |
 
-| ID:PR-15 | Type: Non-functional Requirements (Scalability and Extensibility) |
+| ID:PR-17 | Type: Non-functional Requirements (Scalability and Extensibility) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
 | **Description:** | Ability to add features and functionality as React components. |
@@ -623,7 +645,7 @@ Below are some of the tools that will be used throughout the project.
 | **Priority:** | Very High |
 
 **Longevity:**
-| ID:PR-16 | Type: Non-functional Requirements (Longevity)|
+| ID:PR-18 | Type: Non-functional Requirements (Longevity)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
 | **Description:** | Ability to stay open on a web page for at least 2 hours straight. |
