@@ -156,6 +156,7 @@ None
 #### Access Routine Semantics
 GSignIn():
 - out := navbar sign in box code.
+
 isUser(username, password)
 - out := boolean to check if user has an account 
 
