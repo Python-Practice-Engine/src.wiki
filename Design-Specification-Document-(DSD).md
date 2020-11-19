@@ -452,6 +452,7 @@ None
 | getEasierQuestion | *int*, *string*, *Userstate* | *Question* |  |
 | getHarderQuestion | *int*, *string*, *Userstate* | *Question* |  |
 | getQuestions | *string* | *[int]* |  |
+| getQuestions | *string*,*string* | *[int]* | |
 
 #### Semantics
 #### State Variables
