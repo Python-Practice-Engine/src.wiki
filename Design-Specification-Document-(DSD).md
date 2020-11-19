@@ -35,12 +35,17 @@ While in the prior section, there were numerous changes that are likely to occur
 | Modules     |    Secrets    |  Traceability |
 |-------------|:-------------:|------:|
 | [Header](#header-module) | Provides an interface to login and logout of the site. | [functional requirement 24](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
-| [GNavbar](#gnavbar-module) | Provides an interface to navigate the project site. | [useability requirements: learnability & accessability](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) |
+| [GNavbar](#gnavbar-module) | Provides an interface to navigate the project site. | [useability requirements: learnability & accessability](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) | 
+| [Sign in](#sign-in-module)| Provides users an interface to log into the site | [functional requirement 20](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements)| 
+| [Sign up](#sign-up-module)| Provides users an interface to sign up for an account to the site| [functional requirement 19](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements)| 
+| [Question](#question-module) | Retrieves question's date to populate question page. Uses question's id to get question's text and question's test cases| N/A| 
+| [GList](#glist-module) | A React component that lists any item that has many instances, for example questions. | N/A| 
+| [TestCases](#testcases-module) | A React component that contains a question's corresponding test cases| N/A|
 | [IDE](#ide-module)       | Provides a bridge connection between the Python code relevant modules and the front-end/UI modules.  | [In-Browser IDE](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) & [functional requirement 9](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
 | [Skulpt](#skulpt-module)      | Compiles Python code into Javascript while also providing a suitable runtime environment for the code execution. | [Dependency](https://github.com/Python-Practice-Engine/src/wiki/SRS#25-assumptions-and-dependencies) & [functional requirements 10 & 15](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
 | [MyCodeMirror](#mycodemirror-module) | Provides UI standard elements for the code editor portion of the IDE, elements such as a number line, Python syntax highlighting, etc. |    [Interface](https://github.com/Python-Practice-Engine/src/wiki/SRS#31-external-interfaces) |
 | [Question Orchestrator](#question-orchestrator-module) | Provides an interface to get information from the question database. | [functional requirement 17](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
-| [TestingSubmit](#TestingSubmit-Module) | Provides a method by which the user can compare their solution to an expected answer for the question by submitting their code. |    [functional requirements 11 & 12](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
+| [TestingSubmit](#testingsubmit-module) | Provides a method by which the user can compare their solution to an expected answer for the question by submitting their code. |    [functional requirements 11 & 12](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
 | [User State](#user-state-module) | Tracks the state of the user between services. Contains current question data, understood concepts, and completed questions. | N/A |
 | [Problem Recommendation](#problem-recommendation-module) | Provides a method by which the system will recommend an appropriate problem for the user | [functional requirements 8](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
 | [User Skill Evaluation](#user-skill-evaluation-module) | Evaluates the user skill level based on their past work | [functional requirements 7](https://github.com/Python-Practice-Engine/src/wiki/SRS#32-functional-requirements) |
@@ -87,11 +92,12 @@ render():
 #### Template Module 
 GNavbar
 #### Uses
-None
+-React
+-ReactStrap
 
 #### Syntax
 #### Exported Constants
-None
+GNavbar
 
 #### Exported Types
 None
@@ -102,7 +108,7 @@ None
 | GNavbar |  | GNavbar |  |
 #### Semantics
 #### State Variables
-document: *DOM Object*
+- useState from React.JS
 
 #### State Invariant
 None
@@ -111,10 +117,196 @@ None
 None
 
 #### Access Routine Semantics
-new GNavbar():
- - output: out := self.
- - transitions: document := Composes the navigation bar of the IDE page.
+GNavbar():
+ - output: out := navbar React code.
 
+### Sign in Module
+#### Template Module 
+GSignIn
+#### Uses
+-React
+-ReactStrap
+
+#### Syntax
+#### Exported Constants
+GSignIn
+
+#### Exported Types
+None
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| GSignIn |  | GSignIn |  |
+| isUser | username, password | boolean|  |
+#### Semantics
+#### State Variables
+- useState from React.JS
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+GSignIn():
+- out := navbar sign in box code.
+isUser(username, password)
+- out := boolean to check if user has an account 
+
+
+### Sign up Module
+#### Template Module 
+GSignUp
+#### Uses
+-React
+-ReactStrap
+
+#### Syntax
+#### Exported Constants
+GSignIn
+
+#### Exported Types
+None
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| GSignUp |  | GSignIn |  |
+| checkIfUser | username, password | boolean|  |
+| addNewUser | username, password | newUser |  |
+#### Semantics
+#### State Variables
+- useState from React.JS
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+GSignUp():
+- out := navbar sign in box code.
+  
+checkIfUser(username, password)
+- out := Checks if a user with this username and password already exists in the users database table
+
+addNewUser(username, password)
+- out := Sends a data to the server to add a new user with the following username and password
+
+### Question Module
+#### Template Module 
+Question
+#### Uses
+- React
+- ReactStrap
+
+
+#### Syntax
+#### Exported Constants
+Question
+
+#### Exported Types
+None
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| Question |  | Question |  |
+| getQuestion | questionID | question.Text |  |
+| getQuestionTestCases | questionID | question.testCases |  |
+#### Semantics
+#### State Variables
+- questionID
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+Question():
+ - output: out := question React code.
+getQuestion(questionID)
+    - Out := question.text
+getQuestionTestCases(questionID)
+    - Out := question.testCases
+
+### GList Module
+#### Template Module 
+GList
+#### Uses
+- React
+- ReactStrap
+
+
+#### Syntax
+#### Exported Constants
+GList
+
+#### Exported Types
+None
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| GList | Titles | GList|  |
+| populateList | Titles | GList|  |
+#### Semantics
+#### State Variables
+None
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+GList():
+ - output: out := list React code.
+populateList(titles): 
+- Out := A list the titles populated 
+
+### TestCases Module
+#### Template Module 
+TestCases
+#### Uses
+- React
+- ReactStrap
+
+
+#### Syntax
+#### Exported Constants
+TestCases
+
+#### Exported Types
+None
+
+#### Exported Access Programs
+| Routine name | In |  Out |  Exceptions |
+|:--|:--:|:--:|:--|
+| TestCases |  | TestCases|  |
+| getTestCases | questionID  | question.testCases|  |
+#### Semantics
+#### State Variables
+questionID
+
+#### State Invariant
+None
+
+#### Assumptions
+None
+
+#### Access Routine Semantics
+TestCases():
+- Out := test case React code.
+
+getTestCases(id)
+- Out := Test cases for the question.
 ### Skulpt Module
 
 #### Template Module 
