@@ -346,7 +346,7 @@ React
 
 ReactStrap
 
-MyCodeMirror
+MyCodeMirror Module
 
 #### Syntax
 #### Exported Constants
@@ -584,8 +584,6 @@ Header Module
 GNavbar Module
 
 Skulpt Module
-
-MyCodeMirror Module
 
 TestingSubmit Module
 
