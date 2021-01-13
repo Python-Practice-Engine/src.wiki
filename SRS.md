@@ -714,7 +714,7 @@ _There is no expected physical environment for this project._
 | ID:CR-1 | Type: Non-functional Requirements (Cultural) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
-| **Description:** | The game must not purposefully offend/discriminate against any cultural or religious group |
+| **Description:** | The application must not purposefully offend/discriminate against any cultural or religious group |
 | **Rationale:** | No cultural or religious group should be offended or discriminated against |
 | **Fit Criterion:** | Controversial content is not used nor displayed to the players |
 | **Priority:** | High |
