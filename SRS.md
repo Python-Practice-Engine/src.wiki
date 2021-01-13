@@ -596,14 +596,6 @@ Below are some of the tools that will be used throughout the project.
 
 | ID:PR-12 | Type: Non-functional Requirements (Robustness or Fault Tolerance)|
 | -----------| --------- |
-| **Related PUC: N/A** | Originator: Connor Hewick |
-| **Description:** | In the result of a crash, users completed problems and progress is not lost. |
-| **Rationale:** | If previously completed you have learned the concept and that real learning progress is not lost if the app crashes. |
-| **Fit Criterion:** | Save/upload user progress to the data store after a problem is completed successfully. |
-| **Priority:** | High |
-
-| ID:PR-13 | Type: Non-functional Requirements (Robustness or Fault Tolerance)|
-| -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
 | **Description:** | Services should be stateless |
 | **Rationale:** | Enables resiliency, and ability for any service instance to execute any task |
@@ -611,7 +603,7 @@ Below are some of the tools that will be used throughout the project.
 | **Priority:** | High |
 
 **Capacity:**
-| ID:PR-14| Type: Non-functional Requirements (Capacity)|
+| ID:PR-13| Type: Non-functional Requirements (Capacity)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
 | **Description:** | IDE syntax highlighting |
@@ -619,7 +611,7 @@ Below are some of the tools that will be used throughout the project.
 | **Fit Criterion:** | Highlighting for valid conditionals, variables, loops should all be different |
 | **Priority:** | High |
 
-| ID:PR-15 | Type: Non-functional Requirements (Capacity)|
+| ID:PR-14 | Type: Non-functional Requirements (Capacity)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
 | **Description:** | The system should allow exactly one user to be signed in at a given time on a given device. |
@@ -628,7 +620,7 @@ Below are some of the tools that will be used throughout the project.
 | **Priority:** | Very high |
 
 **Scalability and Extensibility:**
-| ID:PR-16 | Type: Non-functional Requirements (Scalability and Extensibility)|
+| ID:PR-15 | Type: Non-functional Requirements (Scalability and Extensibility)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
 | **Description:** | Increasing the cloud resources behind the app should not lower the performance of the app. |
@@ -636,7 +628,7 @@ Below are some of the tools that will be used throughout the project.
 | **Fit Criterion:** | Compare response times pre and post resource upgrade. |
 | **Priority:** | Very high |
 
-| ID:PR-17 | Type: Non-functional Requirements (Scalability and Extensibility) |
+| ID:PR-16 | Type: Non-functional Requirements (Scalability and Extensibility) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
 | **Description:** | Ability to add features and functionality as React components. |
@@ -645,7 +637,7 @@ Below are some of the tools that will be used throughout the project.
 | **Priority:** | Very High |
 
 **Longevity:**
-| ID:PR-18 | Type: Non-functional Requirements (Longevity)|
+| ID:PR-17 | Type: Non-functional Requirements (Longevity)|
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Connor Hewick |
 | **Description:** | Ability to stay open on a web page for at least 2 hours straight. |
