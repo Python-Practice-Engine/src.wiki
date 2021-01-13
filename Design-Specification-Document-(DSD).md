@@ -346,6 +346,8 @@ React
 
 ReactStrap
 
+MyCodeMirror
+
 #### Syntax
 #### Exported Constants
 None
@@ -379,14 +381,20 @@ new Skulpt():
 componentDidMount():
  - transition: document := Inserts third-party plugin *Skulpt* for the creation of a Python interpreter.
 
-componentDidMount():
+componentWillUnmount():
  - transition: document := Unloads third-party plugin *Skulpt*, used for cleanup of the method.
 
 render():
  - output: out := Front-end html constituting the code editor protion of the IDE Interface Module.
 
-interpreter():
+MyCodeMirror():
+ - transitions: document := Appends convenient and user friendly UI elements to the code editor component of the IDE page.
+
+execute():
  - transition: codeOutput := Compiles Python code into Javascript which is then executed using the internal run-time environment provided by the third-party plugin.
+
+submit():
+ - transition: codeOutput := Compiles Python code appended with the given questions test cases into Javascript which is then executed using the internal run-time environment provided by the third-party plugin, while also verifying the passed test cases.
 
 getElementById(*string*: id):
  - output: out := First *Object* with the specified ID.
@@ -433,14 +441,20 @@ new MyCodeMirror():
 componentDidMount():
  - transition: document := Inserts third-party plugin *CodeMirror* for the creation of a Python interpreter.
 
-componentDidMount():
+componentWillUnmount():
  - transition: document := Unloads third-party plugin *CodeMirror*, used for cleanup of the method.
 
 getElementById(*string*: id):
  - output: out := First *Object* with the specified ID.
 
-CodeMirror(*HTMLElement*: textArea, *optional config:* configObj):
+codemirror(*HTMLElement*: textArea, *optional config:* configObj):
  - output: out := CodeMirror code editor instance.
+
+render():
+ - output: out := Front-end html constituting an overlay of code editor UI elements of the IDE Interface Module.
+
+onEdit():
+ - transition: document := Updates the state of the code editor and updates the overlay for the UI elements.
 
 ### Question Orchestrator Module
 
@@ -615,9 +629,6 @@ GNavbar():
 
 Skulpt():
  - transitions: document := Displays output of written Python when prompted to. 
-
-MyCodeMirror():
- - transitions: document := Appends convenient and user friendly UI elements to the code editor component of the IDE page.
 
 TestingSubmit():
  - transition: document := Displays a comparison between the written solution and the question's expected answer.
