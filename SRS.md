@@ -763,10 +763,10 @@ _There is no expected physical environment for this project._
 | ID:CO-6 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
 | **Related PUC: N/A** | Originator: Afzal Chishti |
-| **Description:** | Adhere to all terms and conditions set by third-party products (Sculpt IO, frameworks, etc) |
-| **Rationale:** | Third-party assets can have various requirements to use them in projects |
-| **Fit Criterion:** | The product will follow all terms of usage and referencing for third party products |
-| **Priority:** | High |
+| **Description:** | Adhere to all terms and conditions set by the supervisor, Dr.Browne |
+| **Rationale:** | To meet the goals of the client/supervisor is the sole reason the product is being created |
+| **Fit Criterion:** | The product meets the goals of the supervisor |
+| **Priority:** | Very High |
 
 | ID:CO-7 | Type: Non-functional Requirements (Compliance) |
 | -----------| --------- |
