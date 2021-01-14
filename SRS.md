@@ -324,6 +324,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the user would not be able to write their answer to the system provided question. |
 | **Fit Criterion:** | The “Code” screen should not only allow the user to type out the program solution, but also give them the ability to execute that code and display the results in the “result” screen. |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx |
 
 | ID:FR-3 | Type: Functional|
 | -----------| --------- |
@@ -332,6 +333,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the user would not be able to select the concept with which they require further explanation or assistance. |
 | **Fit Criterion:** | The system should take the user’s input and determine which of the displayed concepts, related to the programming problem, they require further help with. |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** |  |
 
 | ID:FR-4 | Type: Functional|
 | -----------| --------- |
@@ -340,6 +342,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the system would not be able to function, as its primary purpose is to teach the user the Python programming language through continuous practice. |
 | **Fit Criterion:** | The system should be able to display the current problem it is expecting a result for in the “Question” screen for the user to view.  |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/IDE.jsx#L97-99 |
 
 | ID:FR-5 | Type: Functional|
 | -----------| --------- |
@@ -348,6 +351,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | This operational requirement is fundamental for the self-adjustment portion of the system, without the ability to do so it would be unable to adjust the difficulty of the problems to the user’s skill level. |
 | **Fit Criterion:** | An internal grading scheme, based upon the difficulty of the problem. |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** |  |
 
 | ID:FR-6 | Type: Functional|
 | -----------| --------- |
@@ -356,6 +360,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | This operational requirement is fundamental for the self-adjustment portion of the system, without the ability to do so it would be unable to determine the user’s skill level. |
 | **Fit Criterion:** | An internal grading scheme, based upon the concept graph and other internal logic.|
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** |  |
 
 | ID:FR-7 | Type: Functional|
 | -----------| --------- |
@@ -364,6 +369,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to determine the user’s skill level, the system would be unable to determine the difficulty of the next problem. |
 | **Fit Criterion:** | An internal grading scheme, based upon all the user’s previous solutions grades. |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** |  |
 
 | ID:FR-8 | Type: Functional|
 | -----------| --------- |
@@ -372,6 +378,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | This is the fundamental self-adjustment component of the system, without it it would be unable to gradually increase the user’s understanding of the concepts. |
 | **Fit Criterion:** | A mapping correlation between the user’s evaluated skill level and the difficulty grade of the problems it has at its disposal.  |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** |  |
 
 | ID:FR-9 | Type: Functional|
 | -----------| --------- |
@@ -380,6 +387,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the practice problems provided would not be answerable by the user.  |
 | **Fit Criterion:** | A basic Python IDE centred on the “Code” screen. |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/IDE.jsx |
 
 | ID:FR-10 | Type: Functional|
 | -----------| --------- |
@@ -388,6 +396,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the user would be unable to test their solution. |
 | **Fit Criterion:** | A Python interpreter to execute the code.  |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx |
 
 | ID:FR-11 | Type: Functional|
 | -----------| --------- |
@@ -396,6 +405,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the system would be unable to evaluate the validity of the solution. |
 | **Fit Criterion:** | A Python interpreter to execute the code coupled with some mapping of the given solution to the expected answer.  |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx |
 
 | ID:FR-12 | Type: Functional|
 | -----------| --------- |
@@ -404,6 +414,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the user would be unable to determine whether their solution is correct, which would impede their ability to learn through the practice.  |
 | **Fit Criterion:** | Some internal mapping between the result of the solution’s execution to an expected correct answer for the problem. |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/TestCases.jsx |
 
 | ID:FR-13 | Type: Functional|
 | -----------| --------- |
@@ -412,6 +423,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Allows the user to seek aid when stuck in a specific problem, or seek aid in understanding the relationship between a programming concept and the current problem.  |
 | **Fit Criterion:** | Buttons within the “Help” screen, labelled with relation to a concept used in the current problem. |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | |
 
 | ID:FR-14 | Type: Functional|
 | -----------| --------- |
@@ -420,14 +432,16 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Allows the user the ability to view their sought aid/help with the specific concept they need help in. |
 | **Fit Criterion:** | A pop-up with the provided tutorial for the concept within. |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/TutorialContent.jsx |
 
 | ID:FR-15 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
-| **Description:** | The system must be able to hierarchy map or graph the programming concepts of Python. |
+| **Description:** | The system must be able to generate hierarchy map or graph the programming concepts of Python. |
 | **Rationale:** | Without this structure grading, the difficulty of the problem and the user’s solution would not be able to be correlated to each other, used in self-adjustment.  |
 | **Fit Criterion:** | An internal structure to scale the difficulty of the problem as well as behave as a hierarchy for the concepts used in the problem and user solution. |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** |  |
 
 | ID:FR-16 | Type: Functional|
 | -----------| --------- |
@@ -436,6 +450,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the user would be unable to personally test their solution. |
 | **Fit Criterion:** | A mapping between the execution of the user’s solution to a command-line interface in the “Result” screen. |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L243-L250 |
 
 | ID:FR-17 | Type: Functional|
 | -----------| --------- |
@@ -444,6 +459,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Provides the user with personal customizability. |
 | **Fit Criterion:** | A toggle/counter that can be incremented or decremented, which represents the difficulty setting that the system has assigned to the current problem. |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L174-L194, https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/IDE.jsx#L74-L82 |
 
 | ID:FR-18 | Type: Functional|
 | -----------| --------- |
