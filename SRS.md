@@ -470,6 +470,8 @@ Below are some of the tools that will be used throughout the project.
 | **Priority:** | **Supporting Material:** N/A|
 | **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/TutorialContent.jsx |
 
+### 3.2.1 Requirements Out of Scope
+
 | ID:FR-19 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
