@@ -128,7 +128,7 @@ This is not applicable to this project.
 
 Introduction:
 
-This section will cover all aspects of user interface design, technologies, requirements, and design decisions. The user interface will be divided up into the site’s different webpages, then those webpages will be broken down into reusable React.js (React) components. Since none of us are UI designers we will be using components from well-designed React libraries like ReactStrap (Bootstrap) and Material-UI. Using pre-made React libraries will allow for a professional-looking site without re-inventing the “design wheel”. While actual implementation and in-depth designs are not included in this document there are wireframe diagrams to provide a rough idea of what the site will look like.
+This section will cover all aspects of user interface design, technologies, requirements, and design decisions. The user interface will be divided up into the site’s different webpages, then those webpages will be broken down into reusable React.js (React) components. Since none of us are UI designers we will be using components from the popular Ant React library. Using pre-made React libraries will allow for a professional-looking site without re-inventing the “design wheel”. While actual implementation and in-depth designs are not included in this document there are wireframe diagrams to provide a rough idea of what the site will look like.
 
 Interface Between User and Product:
 
