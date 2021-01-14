@@ -468,6 +468,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Provides the user with an overview of the current question. |
 | **Fit Criterion:** | Labels listed/graphed in the “Help” screen. |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/TutorialContent.jsx |
 
 | ID:FR-19 | Type: Functional|
 | -----------| --------- |
@@ -476,6 +477,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so an individual user would not be able to track their progress across site visits or after they close the tab. |
 | **Fit Criterion:** | The system must store user information: username, password, progress, etc.  |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | |
 
 | ID:FR-20 | Type: Functional|
 | -----------| --------- |
@@ -484,6 +486,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the user would not have access to their progress.  |
 | **Fit Criterion:** | A simple login screen, which takes the user input, username and password, and has the system retrieve their account.  |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | |
 
 | ID:FR-21 | Type: Functional|
 | -----------| --------- |
@@ -492,6 +495,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the user would be unable to switch accounts on a given device.  |
 | **Fit Criterion:** | A logout button within the user interface.  |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | |
 
 | ID:FR-22 | Type: Functional|
 | -----------| --------- |
@@ -500,6 +504,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the user would be unable to access their progress and information. |
 | **Fit Criterion:** | The system accesses and retrieves internal data for the user.  |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | |
 
 | ID:FR-23 | Type: Functional|
 | -----------| --------- |
@@ -508,6 +513,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the user would be unable to view their progress.  |
 | **Fit Criterion:** | The system formats and displays the retrieved account’s information. |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | |
 
 | ID:FR-24 | Type: Functional |
 | -----------| --------- |
@@ -516,6 +522,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the user would be unable to login or view their progress, making account creation pointless. |
 | **Fit Criterion:** | Accounts and account information must be stored in a database for retrieval in other functional requirements.  |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | |
 
 ## 3.3 Quality of Service
 ### 3.3.1 Performance Requirements
