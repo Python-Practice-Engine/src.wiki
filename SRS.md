@@ -315,6 +315,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the user would not be able to properly interact with the difficulty-adjustment functionality of the system. |
 | **Fit Criterion:** | When the user interacts with the “Questions” menu, the system takes the input and determines the appropriate action to be done and response to be shown back to the user.  |
 | **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/QuestionsCollapse.jsx |
 
 | ID:FR-2 | Type: Functional|
 | -----------| --------- |
