@@ -252,11 +252,11 @@ The question component will be used whenever a question is clicked, it still dis
 _Navbar_:
 
 **Description**:
-The navbar component will be used across the site. It makes sense to make it a component since it will make it more reusable. We will be using the pre-made navbar from React.JS. 
+The navbar component will be used across the site. It makes sense to make it a component since it will make it more reusable. We will be using the pre-made navbar (menu component) from AntReact.JS, and each tab on the navbar will be wrapped in a react-router NavLink component.
 
-![Navbar](https://user-images.githubusercontent.com/8367234/99606485-d9941480-29d7-11eb-9d76-74c336db60e4.png)
+![Navbar](https://user-images.githubusercontent.com/25377291/104536004-392c2c00-55e5-11eb-8fdb-605374c08988.png)
 
-Source: https://reactstrap.github.io/components/navbar/
+Source: https://ant.design/components/menu/#components-menu-demo-horizontal
 
 _In-Browser IDE_:
 
