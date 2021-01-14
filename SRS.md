@@ -173,7 +173,7 @@ To build the front-end or the user interface we will be using React.JS. React ha
 
 **React Libraries**:
 
-We will be using a mix of two React libraries. We will be using Twitter’s React library, ReactStrap and Google’s React library Material-UI. Using a mix of these two libraries will allow us to customize the design while still keeping it consistent. Also using ReactStrap’s container and grid layout will assure that the design is responsive. 
+We will be using the Ant Design Library and the react-router-dom library. Using a mix of these two libraries will allow us to customize the design while still keeping it consistent and easy to navigate around. Also using Ant’s grid layout will assure that the design is responsive.  
 
 _Software components_:
 
