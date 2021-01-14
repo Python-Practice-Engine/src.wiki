@@ -273,7 +273,7 @@ _Lists_:
 **Description**:
 There will be lots of list-like components throughout the site, so it is important to pick a list component to be used throughout. Using the same React components throughout is very important to maintaining a persistent design.
 
-![Lists](https://user-images.githubusercontent.com/8367234/99606482-d8fb7e00-29d7-11eb-85c7-406d2ae16426.png)
+![Lists](https://user-images.githubusercontent.com/25377291/104537550-29faad80-55e8-11eb-909b-4f7cc793d280.png)
 
 ### 3.1.2 - Hardware Interfaces
 Since this is a web-based application it is portable and not hardware dependent. 
