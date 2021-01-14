@@ -151,7 +151,7 @@ _Outlined below are some usability requirements alongside their informal definit
   * Error Tolerance: Assuring that there are minimal errors within the site and the site fails gracefully
   * Assuring that any potential failures are accounted for and the error message is detailed so that users can understand that it is the site that failed, not them. 
 * **Subjective satisfaction**: How nice is the site to use?
-  * Using pre-made React libraries will make the site look and feel professional. Material-UI and ReactStrap were made by professional designers and teams, so they meet modern web design standards. It will make the site feel legitimate and modern.
+  * Using pre-made React libraries will make the site look and feel professional. Ant was made by professional designers and teams, so it meets modern web design standards. It will make the site feel legitimate and modern.
   * There will be fun and encouraging messages whenever a user moves on to the next question, so the site is fun to use and feels like a game.
 * **Functionality**: What the application can do
   * Compile Python code and run test cases
