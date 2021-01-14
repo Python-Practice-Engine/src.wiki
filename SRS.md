@@ -281,7 +281,7 @@ Since this is a web-based application it is portable and not hardware dependent.
 ### 3.1.3 - Software Interfaces
 **Databases:**
 
-We will be using a relational database to store data about: user accounts (passwords, usernames, and emails), questions, tutorials, and any other writing on the site. The database we will be using in MySQL 8.0.21. MySQL is open-source and many members of the group have experience with it. As well, it is very popular, so there are lots of online resources and integrates well with Node.JS and Amazon Web Services. 
+We will be using a relational database to store data about: user accounts (passwords, usernames, and emails), questions, tutorials, and any other writing on the site. The database we will be using in MySQL 8.0.21. MySQL is open-source and many members of the group have experience with it. As well, it is very popular, so there are lots of online resources and integrates well with Node.JS and Amazon Web Services. Database endpoint: db-pythonlearning.c6yi2fa1chsl.ca-central-1.rds.amazonaws.com 
 
 **Python:**
 The in-browser IDE will only support Python since users will be students learning Python. Only versions of Python3 will be supported because Python2 has officially reached end-of-life. 
