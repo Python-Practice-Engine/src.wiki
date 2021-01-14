@@ -396,7 +396,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the user would be unable to test their solution. |
 | **Fit Criterion:** | A Python interpreter to execute the code.  |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx |
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L70-L107 |
 
 | ID:FR-11 | Type: Functional|
 | -----------| --------- |
@@ -405,7 +405,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the system would be unable to evaluate the validity of the solution. |
 | **Fit Criterion:** | A Python interpreter to execute the code coupled with some mapping of the given solution to the expected answer.  |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx |
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L109-L156 (Work-In-Progress) |
 
 | ID:FR-12 | Type: Functional|
 | -----------| --------- |
@@ -414,7 +414,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the user would be unable to determine whether their solution is correct, which would impede their ability to learn through the practice.  |
 | **Fit Criterion:** | Some internal mapping between the result of the solution’s execution to an expected correct answer for the problem. |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/TestCases.jsx |
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L109-L156 (Work-In-Progress) |
 
 | ID:FR-13 | Type: Functional|
 | -----------| --------- |
@@ -450,7 +450,7 @@ Below are some of the tools that will be used throughout the project.
 | **Rationale:** | Without the ability to do so the user would be unable to personally test their solution. |
 | **Fit Criterion:** | A mapping between the execution of the user’s solution to a command-line interface in the “Result” screen. |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L243-L250 |
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L28-L35 |
 
 | ID:FR-17 | Type: Functional|
 | -----------| --------- |
