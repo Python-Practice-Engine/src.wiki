@@ -20,26 +20,48 @@ Dr. Jacques Carette
 ***
 # Table of Contents
 
+- [Capstone-Software Requirements Document](#capstone-software-requirements-document)
+    - [Course: COMPSCI 4ZP6A: Capstone Project](#course-compsci-4zp6a-capstone-project)
+    - [Members:](#members)
+    - [Instructor:](#instructor)
+    - [Date:](#date)
+- [Table of Contents](#table-of-contents)
 - [1. Introduction](#1-introduction)
-  * [1.1. Document Purpose](#11-document-purpose)
-  * [1.2 Product Scope](#12-product-scope)
-  * [1.3 Definitions, Acronyms and Abbreviations](#13-definitions-acronyms-and-abbreviations)
-  * [1.4 References](#14-references)
+  - [1.1. Document Purpose](#11-document-purpose)
+  - [1.2 Product Scope](#12-product-scope)
+  - [1.3 Definitions, Acronyms and Abbreviations](#13-definitions-acronyms-and-abbreviations)
+  - [1.4 References](#14-references)
 - [2. Product Overview](#2-product-overview)
-  * [2.1 Product Perspective](#21-product-perspective)
-  * [2.2 Product Functions](#22-product-functions)
-  * [2.3 Product Constraints](#23-product-constraints)
-  * [2.4 User Characteristics](#24-user-characteristics)
-  * [2.5 Assumptions and Dependencies](#25-assumptions-and-dependencies)
-  * [2.6 Apportioning of Requirements](#26-apportioning-of-requirements)
+  - [2.1 Product Perspective](#21-product-perspective)
+  - [2.2 Product Functions](#22-product-functions)
+  - [2.3 Product Constraints](#23-product-constraints)
+  - [2.4 User Characteristics](#24-user-characteristics)
+  - [2.5 Assumptions and Dependencies](#25-assumptions-and-dependencies)
+  - [2.6 Apportioning of Requirements](#26-apportioning-of-requirements)
 - [3. Requirements](#3-requirements)
-  * [3.1 External Interfaces](#31-external-interfaces)
-  * [3.2 Functional Requirements](#32-functional-requirements)
-  * [3.3 Quality of Service](#33-quality-of-service)
-  * [3.4 Compliance](#34-compliance)
-  * [3.5 Design and Implementation](#35-design-and-implementation)
-- [4. Verification](#4-verification)
-- [5. Risks](#5-risks)
+  - [3.1 External Interfaces](#31-external-interfaces)
+    - [3.1.1 User interfaces](#311-user-interfaces)
+    - [3.1.2 - Hardware Interfaces](#312---hardware-interfaces)
+    - [3.1.3 - Software Interfaces](#313---software-interfaces)
+  - [3.2 Functional Requirements](#32-functional-requirements)
+    - [3.2.1 Requirements Out of Scope](#321-requirements-out-of-scope)
+    - [3.2.2 Requirements that are not applicable](#322-requirements-that-are-not-applicable)
+  - [3.3 Quality of Service](#33-quality-of-service)
+    - [3.3.1 Performance Requirements](#331-performance-requirements)
+    - [3.3.2 Security Requirements](#332-security-requirements)
+    - [3.3.3 Reliability and Availability Requirements](#333-reliability-and-availability-requirements)
+    - [3.3.4 Operational and Environmental Requirements](#334-operational-and-environmental-requirements)
+  - [3.4 Compliance](#34-compliance)
+  - [3.5 Design and Implementation](#35-design-and-implementation)
+    - [3.5.1 Installation](#351-installation)
+    - [3.5.2 Distribution](#352-distribution)
+    - [3.5.3 Maintainability](#353-maintainability)
+    - [3.5.4 Reusability](#354-reusability)
+    - [3.5.5 - Portability](#355---portability)
+    - [3.5.6 Cost](#356-cost)
+    - [3.5.7 Deadlines](#357-deadlines)
+- [4 Verification](#4-verification)
+- [5 Risks](#5-risks)
 ***
 
 # 1. Introduction
@@ -102,15 +124,14 @@ The application is a new, self-contained product that tackles the task of educat
 
 ## 2.2 Product Functions
 
-The major function would be to dynamically recommend a problem to the user based on their prior experience regarding the problems they solved. However, users should also be able to just choose a problem from the problem set as well. In addition, when users are solving a problem they have multiple options in addition to solving the problem like reading a summary of the concepts the problem covers and being able to change the difficulty of the problem to an easier or more difficult problem on the same set of topics. The main feature of the application that makes it different from the countless other resources for Python learning is the recommendation of a problem. This in addition with the help that will be provided for each problem makes the application of the knowledge more difficult but ensures the users have a good grasp on the topic.
-
+The major function would be to dynamically recommend a problem to the user based on their prior experience regarding the problems they solved. In addition, when users are solving a problem they have multiple options in addition to solving the problem like reading a summary of the concepts the problem covers and being able to change the difficulty of the problem to an easier or more difficult problem on the same set of topics. The main feature of the application that makes it different from the countless other resources for Python learning is the recommendation of a problem. 
 ## 2.3 Product Constraints
 
 The product while it works with almost all web browsers is tailored to work with Chrome version 86, Safari version 13, Firefox version 81 and Edge version 86. Furthermore, it would be made to fit the criteria of having high usability by ensuring high availability as well as the ability to customize views at specific points. In addition, it would have to meet the standards of the FIPPA and AODA. Furthermore, some more constraints would be to ensure this product is an open-source product that can be used and added to by anyone in the future.
 
 ## 2.4 User Characteristics
 
-The major user class that would use this product would-be students. Students would be the class for users whose purpose is to learn Python and its concepts through the solving of problems. Students can use this to identify their problem areas and can then focus on those specific areas to ensure they have a good understanding of the topic. Since this is an open-source project, there will be few other user classes whereas, with similar sites such as Hackerrank and Leetcode, companies such as Google, Microsoft, Amazon could be a user class that utilizes the product for the interviewing process. In this case, the only other major user class could be an administrator who is in charge of adding new problems and tutorials to the site. 
+The major user class that would use this product would be students. Students would be the class for users whose purpose is to learn Python and its concepts through the solving of problems. Students can use this to identify their problem areas and can then focus on those specific areas to ensure they have a good understanding of the topic. Since this is an open-source project, there will be few other user classes whereas, with similar sites such as Hackerrank and Leetcode, companies such as Google, Microsoft, Amazon could be a user class that utilizes the product for the interviewing process. In this case, the only other major user class could be an administrator who is in charge of adding new problems and tutorials to the site. 
 
 ## 2.5 Assumptions and Dependencies
 
@@ -140,7 +161,7 @@ _Outlined below are some usability requirements alongside their informal definit
 
 * **Learnability**: How quickly the user can pick up how to use the site
   * There will be relatively few features, so users will only need to learn how to use the in-browser IDE
-  * The IDE will follow a similar design to popular IDE’s like Eclipse and Visual Studio. There will be a play button at the top, the code will run, and then there will be a success message if all cases have passed or an error message if cases fail or there are compilation errors.
+  * The IDE will follow a similar design to popular IDE’s like Eclipse and Visual Studio. There will be a run button below the IDE, the code will run, and then there will be a success message if all cases have passed or an error message if cases fail or there are compilation errors.
   * After completing one question it will become clear how to navigate the site because all questions will follow the same workflow. The workflow will roughly be: write code -> compile code -> see if test cases pass -> move onto next question or re-try the current one. 
 * **Accessibility**: How accessible is the site for users with disabilities.
   * Using alternate text for any images displayed
@@ -155,21 +176,22 @@ _Outlined below are some usability requirements alongside their informal definit
   * There will be fun and encouraging messages whenever a user moves on to the next question, so the site is fun to use and feels like a game.
 * **Functionality**: What the application can do
   * Compile Python code and run test cases
-  * Have a list of Python questions users can do in which the help is tailor made for the problem 
+  * Have a list of Python questions users can do
   * Recommend an appropriate problem for user
   * Have a concept graph to represent which questions need to be completed before the user can move onto the next concept
 
 **Convenience requirements**: 
 
 * User accounts
-* Showing a user’s progress, (i.e. where they are in the concept graph)
-* Having an admin view where Dr. Browne can 
+* Showing a user’s progress
+  * No longer applicable as concept map will no longer be shown
+* Having an admin view where Dr. Browne can (not something highly requested by Dr.Browne, feature )
   - Upload new questions through a UI rather than having to manually add new questions to the database
   - Add new concepts through UI
 
 **React**:
-
-To build the front-end or the user interface we will be using React.JS. React has become the standard web framework for creating reusable web components. The amazing thing about React is that developers are able to create their own React libraries reuse components rather than copying and pasting HTML to recreate the same component. While we will be using external libraries there will be a lot of customization, so in the end, we will create our own library of React components that are a mix of external components and customized components. 
+ 
+To build the front-end or the user interface we will be using React JS. React has become the standard web framework for creating reusable web components. The amazing thing about React is that developers are able to create their own React libraries and reuse components rather than copying and pasting HTML to recreate the same component. While we will be using external libraries there will be a lot of customization, so in the end, we will create our own library of React components that are a mix of external components and customized components. 
 
 **React Libraries**:
 
@@ -180,19 +202,6 @@ _Software components_:
 <ins>Web Pages</ins>:
 
 _Below we have outlined the different pages that our site will contain. Each page has a description, a diagram of what it might look like, and its purpose._
- 
-<ins>Landing Page</ins>:
-
-**Description**: 
-
-The landing page will be the first page a user sees when they navigate to the site. It will have a simple welcome message, a description of the site, and a place where users can login or register. 
- 
-**Purpose**:
-
-The landing page will be the very first page users see when they visit the site, so it’s important that it contains a blurb about what the site is and why users should sign up for it. It should also draw users to the signup button so that they start using the site.
-
-**Diagram**:
-![LandingPage](https://user-images.githubusercontent.com/8367234/99606481-d8fb7e00-29d7-11eb-9865-7d1a12330ec8.png)
 
 <ins>Login Page</ins>:
 
@@ -210,25 +219,6 @@ This is the page users are directed to when you click sign-up and it will allow 
 
 **Diagram**:
 ![RegistrationPage](https://user-images.githubusercontent.com/8367234/99606490-da2cab00-29d7-11eb-9a9e-462025bfd477.png)
-
-<ins>Account Landing Page</ins>:
-
-**Description**: 
-This is the page users will see when they log into their account. It will be personal to each account based on the progress they have made through the questions. 
- 
-**Purpose**:
-This is a landing page that provides users with quick shortcuts to questions they need to do next, tutorials, and other resources.
-
-**Diagram**:
-![AccountLandingPage](https://user-images.githubusercontent.com/8367234/99606478-d862e780-29d7-11eb-9044-9a10f2ec93f7.png)
-
-<ins>Questions homepage</ins>:
-
-**Description/Purpose:**
-This will be a page that has a link to all the questions available on the site. The questions will be categorized by the topic they cover and go in order from easiest to hardest.
-
-**Diagram**:
-![QuestionsHomepage](https://user-images.githubusercontent.com/8367234/99606489-da2cab00-29d7-11eb-8741-5fef6740f202.png)
 
 <ins>In-Browser/IDE</ins>:
 
@@ -268,27 +258,19 @@ We will be using Skulpt which is an in-browser Python interpreter. Creating a ne
 
 Source: https://skulpt.org/
 
-_Lists_:
-
-**Description**:
-There will be lots of list-like components throughout the site, so it is important to pick a list component to be used throughout. Using the same React components throughout is very important to maintaining a persistent design.
-
-![Lists](https://user-images.githubusercontent.com/25377291/104537550-29faad80-55e8-11eb-909b-4f7cc793d280.png)
-
 ### 3.1.2 - Hardware Interfaces
 Since this is a web-based application it is portable and not hardware dependent. 
 
 ### 3.1.3 - Software Interfaces
 **Databases:**
 
-We will be using a relational database to store data about: user accounts (passwords, usernames, and emails), questions, tutorials, and any other writing on the site. The database we will be using in MySQL 8.0.21. MySQL is open-source and many members of the group have experience with it. As well, it is very popular, so there are lots of online resources and integrates well with Node.JS and Amazon Web Services. Database endpoint: db-pythonlearning.c6yi2fa1chsl.ca-central-1.rds.amazonaws.com 
+We will be using a relational database to store data about: user id, questions, tutorials, and any other writing on the site. The user account information such as email, password, etc. will all be stored on an AWS Cognito user pool. The database we will be using in MySQL 8.0.21. MySQL is open-source and many members of the group have experience with it. As well, it is very popular, so there are lots of online resources and integrates well with Node.JS and Amazon Web Services. Database endpoint: db-pythonlearning.c6yi2fa1chsl.ca-central-1.rds.amazonaws.com 
 
 **Python:**
 The in-browser IDE will only support Python since users will be students learning Python. Only versions of Python3 will be supported because Python2 has officially reached end-of-life. 
 
 **API's:**
 _In order to keep our application more organized, each API will do one thing and fetch one set of data. These four API’s are a preliminary outline of the potential API’s needed._
-* User data API: An API that fetches data from the Users table, including verifying a user has an account and adding new users when they register. 
 * Content API: An API that fetches all the content for the landing page and any other blurbs.
 * Tutorial API: An API that fetches all the data for the tutorials on the site. Code reference: https://github.com/Python-Practice-Engine/src/blob/main/back-end/index.js#L55 
 * Question API: An API that fetches all the data for the questions, including the question description, the question’s test cases, and any other information pertaining to the question.  Code reference: https://github.com/Python-Practice-Engine/src/blob/main/back-end/index.js#L33
@@ -305,19 +287,11 @@ Below are some of the tools that will be used throughout the project.
 - MySQL
 - Skulpt
 - Github
+- AWS Cognito
 
 ## 3.2 Functional Requirements
 
-| ID:FR-1 | Type: Functional |
-| -----------| --------- |
-| **PUC:** N/A | **Originator:** Akram Elwazani |
-| **Description:** | The system must be able to match an interaction in the “Questions” menu with the correct response. |
-| **Rationale:** | Without the ability to do so the user would not be able to properly interact with the difficulty-adjustment functionality of the system. |
-| **Fit Criterion:** | When the user interacts with the “Questions” menu, the system takes the input and determines the appropriate action to be done and response to be shown back to the user.  |
-| **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/QuestionsCollapse.jsx |
-
-| ID:FR-2 | Type: Functional|
+| ID:FR-1 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The system must be able to match an interaction in the “Code”/”IDE” screen with the correct response. |
@@ -326,61 +300,34 @@ Below are some of the tools that will be used throughout the project.
 | **Priority:** | **Supporting Material:** N/A|
 | **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx |
 
-| ID:FR-3 | Type: Functional|
-| -----------| --------- |
-| **PUC:** N/A | **Originator:** Akram Elwazani |
-| **Description:** | The system must be able to match an interaction in the “Help” screen with the correct response. |
-| **Rationale:** | Without the ability to do so the user would not be able to select the concept with which they require further explanation or assistance. |
-| **Fit Criterion:** | The system should take the user’s input and determine which of the displayed concepts, related to the programming problem, they require further help with. |
-| **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** |  |
-
-| ID:FR-4 | Type: Functional|
+| ID:FR-2 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The system must provide a Python programming question/problem to the user. |
 | **Rationale:** | Without the ability to do so the system would not be able to function, as its primary purpose is to teach the user the Python programming language through continuous practice. |
 | **Fit Criterion:** | The system should be able to display the current problem it is expecting a result for in the “Question” screen for the user to view.  |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/IDE.jsx#L97-99 |
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/IDE.jsx#L291-L308 |
 
-| ID:FR-5 | Type: Functional|
-| -----------| --------- |
-| **PUC:** N/A | **Originator:** Akram Elwazani |
-| **Description:** | The system must be able to grade the difficulty of its questions/problems. |
-| **Rationale:** | This operational requirement is fundamental for the self-adjustment portion of the system, without the ability to do so it would be unable to adjust the difficulty of the problems to the user’s skill level. |
-| **Fit Criterion:** | An internal grading scheme, based upon the difficulty of the problem. |
-| **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** |  |
-
-| ID:FR-6 | Type: Functional|
-| -----------| --------- |
-| **PUC:** N/A | **Originator:** Akram Elwazani |
-| **Description:** | The system must be able to grade the skill of the user’s response to a given problem. |
-| **Rationale:** | This operational requirement is fundamental for the self-adjustment portion of the system, without the ability to do so it would be unable to determine the user’s skill level. |
-| **Fit Criterion:** | An internal grading scheme, based upon the concept graph and other internal logic.|
-| **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** |  |
-
-| ID:FR-7 | Type: Functional|
+| ID:FR-3 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The system must be able to evaluate the user’s skill level.  |
 | **Rationale:** | Without the ability to determine the user’s skill level, the system would be unable to determine the difficulty of the next problem. |
 | **Fit Criterion:** | An internal grading scheme, based upon all the user’s previous solutions grades. |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** |  |
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L86-L151 |
 
-| ID:FR-8 | Type: Functional|
+| ID:FR-4 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The system must be able to match the overall user’s skill level with the appropriate difficulty of the next problem to be provided. |
 | **Rationale:** | This is the fundamental self-adjustment component of the system, without it it would be unable to gradually increase the user’s understanding of the concepts. |
 | **Fit Criterion:** | A mapping correlation between the user’s evaluated skill level and the difficulty grade of the problems it has at its disposal.  |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** |  |
+| **Code Reference** | Not explicitly done anywhere but handled by IDE.jsx component |
 
-| ID:FR-9 | Type: Functional|
+| ID:FR-5 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The user must be able to create a program solution to the provided problem. |
@@ -389,43 +336,34 @@ Below are some of the tools that will be used throughout the project.
 | **Priority:** | **Supporting Material:** N/A|
 | **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/IDE.jsx |
 
-| ID:FR-10 | Type: Functional|
+| ID:FR-6 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The user must be able to execute a program solution to the provided problem. |
 | **Rationale:** | Without the ability to do so the user would be unable to test their solution. |
 | **Fit Criterion:** | A Python interpreter to execute the code.  |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L70-L107 |
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L155-L201 |
 
-| ID:FR-11 | Type: Functional|
+| ID:FR-7 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The user must be able to commit a program solution to the provided problem. |
 | **Rationale:** | Without the ability to do so the system would be unable to evaluate the validity of the solution. |
 | **Fit Criterion:** | A Python interpreter to execute the code coupled with some mapping of the given solution to the expected answer.  |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L109-L156 (Work-In-Progress) |
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L86-L151 |
 
-| ID:FR-12 | Type: Functional|
+| ID:FR-8 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The system must be able to determine whether the user’s program solution is a valid solution to the problem it provided.  |
 | **Rationale:** | Without the user would be unable to determine whether their solution is correct, which would impede their ability to learn through the practice.  |
 | **Fit Criterion:** | Some internal mapping between the result of the solution’s execution to an expected correct answer for the problem. |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L109-L156 (Work-In-Progress) |
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L86-L151 |
 
-| ID:FR-13 | Type: Functional|
-| -----------| --------- |
-| **PUC:** N/A | **Originator:** Akram Elwazani |
-| **Description:** | The user must be able to prompt the system for help in the “Help” screen. |
-| **Rationale:** | Allows the user to seek aid when stuck in a specific problem, or seek aid in understanding the relationship between a programming concept and the current problem.  |
-| **Fit Criterion:** | Buttons within the “Help” screen, labelled with relation to a concept used in the current problem. |
-| **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | |
-
-| ID:FR-14 | Type: Functional|
+| ID:FR-9 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The system must be able to provide the correct tutorial for the prompted help. |
@@ -434,25 +372,25 @@ Below are some of the tools that will be used throughout the project.
 | **Priority:** | **Supporting Material:** N/A|
 | **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/TutorialContent.jsx |
 
-| ID:FR-15 | Type: Functional|
+| ID:FR-10 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The system must be able to generate hierarchy map or graph the programming concepts of Python. |
 | **Rationale:** | Without this structure grading, the difficulty of the problem and the user’s solution would not be able to be correlated to each other, used in self-adjustment.  |
 | **Fit Criterion:** | An internal structure to scale the difficulty of the problem as well as behave as a hierarchy for the concepts used in the problem and user solution. |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** |  |
+| **Code Reference** |  Not explicitly done anywhere, but handled by our formatting of tables in the database |
 
-| ID:FR-16 | Type: Functional|
+| ID:FR-11 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The system must be able to display the results of the user’s solution to the “Result” screen.  |
 | **Rationale:** | Without the ability to do so the user would be unable to personally test their solution. |
 | **Fit Criterion:** | A mapping between the execution of the user’s solution to a command-line interface in the “Result” screen. |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L28-L35 |
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/IDE.jsx#L223-L230 |
 
-| ID:FR-17 | Type: Functional|
+| ID:FR-12 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The user must be able to manually adjust the difficulty of the problems being provided by the system.   |
@@ -461,70 +399,108 @@ Below are some of the tools that will be used throughout the project.
 | **Priority:** | **Supporting Material:** N/A|
 | **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Skulpt.jsx#L174-L194, https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/IDE.jsx#L74-L82 |
 
-| ID:FR-18 | Type: Functional|
+| ID:FR-13 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The user must be able to see all programming concepts related to the current problem.   |
 | **Rationale:** | Provides the user with an overview of the current question. |
 | **Fit Criterion:** | Labels listed/graphed in the “Help” screen. |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/TutorialContent.jsx |
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/IDE.jsx#L55-L146 |
 
-### 3.2.1 Requirements Out of Scope
-
-| ID:FR-19 | Type: Functional|
+| ID:FR-14 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The user must be able to create an account. |
 | **Rationale:** | Without the ability to do so an individual user would not be able to track their progress across site visits or after they close the tab. |
 | **Fit Criterion:** | The system must store user information: username, password, progress, etc.  |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | |
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/SignUpStateHook.jsx |
 
-| ID:FR-20 | Type: Functional|
+| ID:FR-15 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The user must be allowed to log in to their accounts if they wish to. |
 | **Rationale:** | Without the ability to do so the user would not have access to their progress.  |
 | **Fit Criterion:** | A simple login screen, which takes the user input, username and password, and has the system retrieve their account.  |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | |
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/LoginStateHook.jsx |
 
-| ID:FR-21 | Type: Functional|
+| ID:FR-16 | Type: Functional|
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The user must be able to logout of their account. |
 | **Rationale:** | Without the ability to do so the user would be unable to switch accounts on a given device.  |
 | **Fit Criterion:** | A logout button within the user interface.  |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | |
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Logout.jsx |
 
-| ID:FR-22 | Type: Functional|
-| -----------| --------- |
-| **PUC:** N/A | **Originator:** Akram Elwazani |
-| **Description:** | The system must be able to retrieve the user’s information on the profile screen. |
-| **Rationale:** | Without the ability to do so the user would be unable to access their progress and information. |
-| **Fit Criterion:** | The system accesses and retrieves internal data for the user.  |
-| **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | |
-
-| ID:FR-23 | Type: Functional|
-| -----------| --------- |
-| **PUC:** N/A | **Originator:** Akram Elwazani |
-| **Description:** | The system must be able to display the user’s information on the profile screen. |
-| **Rationale:** | Without the ability to do so the user would be unable to view their progress.  |
-| **Fit Criterion:** | The system formats and displays the retrieved account’s information. |
-| **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | |
-
-| ID:FR-24 | Type: Functional |
+| ID:FR-17 | Type: Functional |
 | -----------| --------- |
 | **PUC:** N/A | **Originator:** Akram Elwazani |
 | **Description:** | The system must be able to store user accounts.  |
 | **Rationale:** | Without the ability to do so the user would be unable to login or view their progress, making account creation pointless. |
 | **Fit Criterion:** | Accounts and account information must be stored in a database for retrieval in other functional requirements.  |
 | **Priority:** | **Supporting Material:** N/A|
-| **Code Reference** | |
+| **Code Reference** | https://github.com/Python-Practice-Engine/src/blob/main/front-end/src/components/Logout.jsx |
+### 3.2.1 Requirements Out of Scope
+
+| ID:FR-18 | Type: Functional|
+| -----------| --------- |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to retrieve the user’s information on the profile screen. |
+| **Rationale:** | Without the ability to do so the user would be unable to access their progress and information. |
+| **Fit Criterion:** | The system accesses and retrieves internal data for the user.  |
+| **Priority:** | **Supporting Material:** N/A|
+| **Reasoning** | Supervisor wanted application to be a one page application, was not interested in handling account details |
+
+| ID:FR-19 | Type: Functional|
+| -----------| --------- |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to display the user’s information on the profile screen. |
+| **Rationale:** | Without the ability to do so the user would be unable to view their progress.  |
+| **Fit Criterion:** | The system formats and displays the retrieved account’s information. |
+| **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | Accounts was a low priority for application, so work around accounts was done as an added benefit but not something that was expected by the supervisor |
+
+| ID:FR-20 | Type: Functional|
+| -----------| --------- |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to match an interaction in the “Help” screen with the correct response. |
+| **Rationale:** | Without the ability to do so the user would not be able to select the concept with which they require further explanation or assistance. |
+| **Fit Criterion:** | The system should take the user’s input and determine which of the displayed concepts, related to the programming problem, they require further help with. |
+| **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | Focused on other parts of our application such as our recommendation algorithm in more detail |
+
+| ID:FR-21 | Type: Functional|
+| -----------| --------- |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to grade the difficulty of its questions/problems. |
+| **Rationale:** | This operational requirement is fundamental for the self-adjustment portion of the system, without the ability to do so it would be unable to adjust the difficulty of the problems to the user’s skill level. |
+| **Fit Criterion:** | An internal grading scheme, based upon the difficulty of the problem. |
+| **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | Handled by how our questions have been re-organized |
+
+| ID:FR-22 | Type: Functional|
+| -----------| --------- |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The user must be able to prompt the system for help in the “Help” screen. |
+| **Rationale:** | Allows the user to seek aid when stuck in a specific problem, or seek aid in understanding the relationship between a programming concept and the current problem.  |
+| **Fit Criterion:** | Buttons within the “Help” screen, labelled with relation to a concept used in the current problem. |
+| **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | Focused on other parts of our application such as our recommendation algorithm in more detail |
+
+
+### 3.2.2 Requirements that are not applicable
+
+| ID:FR-23 | Type: Functional|
+| -----------| --------- |
+| **PUC:** N/A | **Originator:** Akram Elwazani |
+| **Description:** | The system must be able to grade the skill of the user’s response to a given problem. |
+| **Rationale:** | This operational requirement is fundamental for the self-adjustment portion of the system, without the ability to do so it would be unable to determine the user’s skill level. |
+| **Fit Criterion:** | An internal grading scheme, based upon the concept graph and other internal logic.|
+| **Priority:** | **Supporting Material:** N/A|
+| **Code Reference** | Grading is no longer necessary, user must pass all testcases otherwise it is considered a failure |
 
 ## 3.3 Quality of Service
 ### 3.3.1 Performance Requirements
@@ -819,7 +795,7 @@ One of the best advantages of using React will be the fact that components can b
 Portability will not be an issue in this case since the website will be hosted on a publicly accessible URL. 
 
 ### 3.5.6 Cost
-The main cost would entail the price of hosting the site. This will be taken care of by the supervisor and excluding that, there will not be any additional costs.
+The main cost would entail the price of hosting the site. In addition, there will be costs for hosting AWS services such as EC2 which application will run on. In addition, cost of Cognito which comes into play if there are more than 50,000 monthly active users. These costs will be taken care of by the supervisor. 
 
 ### 3.5.7 Deadlines
 
